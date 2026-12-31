@@ -1,0 +1,100 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 542.09266226869772,
+            "y": 233.82333708769698
+          },
+          "nodeIndex": "bikeshare_trips",
+          "nodeLineageTag": "325379c3-9afc-4278-983f-f52530da455b",
+          "size": {
+            "height": 931.76444945026265,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 896.94111236256572,
+            "y": 607.27955280235551
+          },
+          "nodeIndex": "Dates",
+          "nodeLineageTag": "cbb1b654-3d52-4216-9b5e-6dc63363c159",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 147.83199871278961,
+            "y": 238.27711493698646
+          },
+          "nodeIndex": "bikeshare_station_info",
+          "nodeLineageTag": "845dbd81-01dd-468c-90d2-439da43cd94e",
+          "size": {
+            "height": 408,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 142.60510978814489,
+            "y": 756.0671133279734
+          },
+          "nodeIndex": "bikeshare_regions",
+          "nodeLineageTag": "fada83f3-9221-439d-a3d9-e6179b535be5",
+          "size": {
+            "height": 145,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 902.495778171092,
+            "y": 892.982458782538
+          },
+          "nodeIndex": "Меры",
+          "nodeLineageTag": "538c4c9d-3da6-43b5-a15d-08f690d8eab9",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 863.59688409760588,
+            "y": 27.610550549737354
+          },
+          "nodeIndex": "Stations",
+          "nodeLineageTag": "5e128898-a8a4-4be6-965e-2bb5ce970d41",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 5
+        }
+      ],
+      "name": "Все таблицы",
+      "zoomValue": 44.905697313103978,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Все таблицы",
+  "defaultDiagram": "Все таблицы"
+}

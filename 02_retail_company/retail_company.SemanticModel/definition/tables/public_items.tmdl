@@ -1,0 +1,49 @@
+table public_items
+	lineageTag: 869f545c-5f52-4ad4-b177-2cdc1121537f
+
+	column item_id
+		dataType: int64
+		formatString: 0
+		lineageTag: afeaff29-cdfb-4cfa-9422-d9cec2a98efd
+		summarizeBy: none
+		sourceColumn: item_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column item_name
+		dataType: string
+		lineageTag: a8df5f08-3cb5-4f99-bcdf-6181bd36fcdd
+		summarizeBy: none
+		sourceColumn: item_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column item_category
+		dataType: string
+		lineageTag: 63ccb07d-6712-4bec-a89a-3ec26f78744a
+		summarizeBy: none
+		sourceColumn: item_category
+
+		annotation SummarizationSetBy = Automatic
+
+	column price
+		dataType: double
+		lineageTag: 89a2af50-c1d6-4f25-9496-bef11db871d3
+		summarizeBy: none
+		sourceColumn: price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition public_items = m
+		mode: import
+		source =
+				let
+				    Источник = MySQL.Database("49.13.21.61:3306", "Student", [ReturnSingleDatabase=true]),
+				    Student_public_items = Источник{[Schema="Student",Item="public_items"]}[Data]
+				in
+				    Student_public_items
+
+	annotation PBI_ResultType = Table
+

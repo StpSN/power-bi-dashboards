@@ -1,0 +1,44 @@
+model Model
+	culture: ru-RU
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: ru-RU
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["nomenclature_reference","sales_view","sales_summary","public_clients","public_incomes","public_items","public_orders","public_order_status","public_sales","public_stocks","public_revenue_wb","public_sales_reports","public_staff","public_view_name","public_wb","tariffs_and_shipping"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table nomenclature_reference
+ref table DateTableTemplate_9fba8be7-4ae0-4c0d-b7fd-a9afcabd61a7
+ref table LocalDateTable_f7119680-60d2-46e9-af59-af8ea723b174
+ref table sales_view
+ref table sales_summary
+ref table LocalDateTable_582a1677-2aed-4e31-8ab7-c2aab56f009c
+ref table public_clients
+ref table LocalDateTable_94d5dedc-4899-4b10-8786-65cc71453ec1
+ref table public_incomes
+ref table public_items
+ref table public_orders
+ref table public_order_status
+ref table public_sales
+ref table public_stocks
+ref table LocalDateTable_cc733bca-e15e-480f-baf6-b99abb3c137e
+ref table public_revenue_wb
+ref table public_sales_reports
+ref table public_staff
+ref table LocalDateTable_efb10672-1e27-4299-9b6a-6fbbb850365f
+ref table public_view_name
+ref table public_wb
+ref table tariffs_and_shipping
+ref table Меры
+ref table Date
+ref table LocalDateTable_eb985169-2d52-4efb-b6d3-f800834056cd
+ref table LocalDateTable_89778c7d-f7ea-4a41-be20-b6b3e5011222
+ref table LocalDateTable_a3652459-d733-4bf2-8a7b-8e4bfe604cf2
+
+ref cultureInfo ru-RU
+

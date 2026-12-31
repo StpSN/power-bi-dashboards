@@ -1,0 +1,82 @@
+table public_orders
+	lineageTag: b47a863c-0b37-40db-9e1c-05d53d09335c
+
+	column order_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 58c673ed-6f30-49fc-b67a-e12846d0944d
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column client_id
+		dataType: double
+		formatString: 0
+		lineageTag: ba18a115-03fb-4ff3-9d4f-b68e4fcdb9dd
+		summarizeBy: none
+		sourceColumn: client_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 792cbbfa-f5d6-4c6d-b1bb-e0ed7961625c
+		summarizeBy: none
+		sourceColumn: order_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column order_status_id
+		dataType: int64
+		formatString: 0
+		lineageTag: f30b8e39-b200-4049-9e9d-220b212a9c5f
+		summarizeBy: none
+		sourceColumn: order_status_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_amount
+		dataType: double
+		lineageTag: 50a5bf58-762a-409b-b852-2a979699d210
+		summarizeBy: sum
+		sourceColumn: total_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column payment_method
+		dataType: string
+		lineageTag: d2938dad-f30f-4d8a-9114-10f67f4c7401
+		summarizeBy: none
+		sourceColumn: payment_method
+
+		annotation SummarizationSetBy = Automatic
+
+	column shipping_address
+		dataType: string
+		lineageTag: 23f72b9a-665d-46a8-bf10-2883632aacdc
+		summarizeBy: none
+		sourceColumn: shipping_address
+
+		annotation SummarizationSetBy = Automatic
+
+	partition public_orders = m
+		mode: import
+		source =
+				let
+				    Источник = MySQL.Database("49.13.21.61:3306", "Student", [ReturnSingleDatabase=true]),
+				    Student_public_orders = Источник{[Schema="Student",Item="public_orders"]}[Data],
+				    #"Сортированные строки" = Table.Sort(Student_public_orders,{{"client_id", Order.Ascending}}),
+				    #"Замененное значение" = Table.ReplaceValue(#"Сортированные строки",null,152,Replacer.ReplaceValue,{"client_id"})
+				in
+				    #"Замененное значение"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Навигация
+

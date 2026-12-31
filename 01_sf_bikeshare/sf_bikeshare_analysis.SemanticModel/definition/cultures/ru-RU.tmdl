@@ -1,0 +1,304 @@
+cultureInfo ru-RU
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "меры.поездки": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Поездки"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Поездок всего": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "меры.поездок_в_день": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Поездок в день"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Поездок в день в среднем": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "В день": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "меры.средняя_длительность_мин": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Средняя длительность, мин"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Средняя длительность, мин": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Минут": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "меры.медианная_длительность_мин": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Медианная длительность, мин"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Медианная длительность, мин": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "меры.доля_подписчиков_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Доля подписчиков, %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Доля поездок подписчиков": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "меры.рост_к_пред__периоду_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Рост к пред. периоду, %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "К пред. периоду": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "меры.рост_к_прошлому_году_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Рост к прошлому году, %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "К прошлому году": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "меры.загрузка_места_в_день": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Загрузка места в день"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "На место в день": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "меры.индекс_загрузки": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Индекс загрузки"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Индекс": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "меры.поездки_подписчиков": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Поездки подписчиков"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Поездки подписчиков": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "меры.поездки_разовых_пользователей": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Поездки разовых пользователей"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Поездки разовых пользователей": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "меры.средний_возраст": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Средний возраст"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Средний возраст, лет": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "bikeshare_trips.час_начала": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "bikeshare_trips",
+			          "ConceptualProperty": "Час начала"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Час": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

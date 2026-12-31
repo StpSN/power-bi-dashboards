@@ -1,0 +1,60 @@
+table public_sales_reports
+	lineageTag: d53029cb-cd2d-4345-a158-bfb843075fed
+
+	column report_id
+		dataType: int64
+		formatString: 0
+		lineageTag: e4421131-4094-473d-a5c6-68b941b3ab44
+		summarizeBy: sum
+		sourceColumn: report_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column report_name
+		dataType: string
+		lineageTag: bc6bbd2b-ba6e-42ed-adfe-d446d9894752
+		summarizeBy: none
+		sourceColumn: report_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column generation_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: de24bfb4-ad4a-4961-9365-1d4326dc79a6
+		summarizeBy: none
+		sourceColumn: generation_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column total_sales
+		dataType: double
+		lineageTag: 2855d4eb-486d-497d-802b-3ea6e1b86fc8
+		summarizeBy: sum
+		sourceColumn: total_sales
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column currency
+		dataType: string
+		lineageTag: 00d328ea-cba3-46b8-885f-23afc9682749
+		summarizeBy: none
+		sourceColumn: currency
+
+		annotation SummarizationSetBy = Automatic
+
+	partition public_sales_reports = m
+		mode: import
+		source =
+				let
+				    Источник = MySQL.Database("49.13.21.61:3306", "Student", [ReturnSingleDatabase=true]),
+				    Student_public_sales_reports = Источник{[Schema="Student",Item="public_sales_reports"]}[Data]
+				in
+				    Student_public_sales_reports
+
+	annotation PBI_ResultType = Table
+

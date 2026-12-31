@@ -1,0 +1,122 @@
+table Date
+	lineageTag: c20caf98-6146-47f1-96b3-b0517279dba8
+
+	column Date
+		formatString: General Date
+		lineageTag: 99fcfb02-f094-4932-b9b2-61114eb0f336
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		variation Изменение
+			isDefault
+			relationship: 6cba1e4c-95d2-485a-8451-a57840e7254e
+			defaultHierarchy: LocalDateTable_a3652459-d733-4bf2-8a7b-8e4bfe604cf2.'Иерархия дат'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Год
+		formatString: 0
+		lineageTag: 22ba508f-470a-41f1-9fbb-f48832215cf1
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Год]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Номер Квартала'
+		formatString: 0
+		lineageTag: 57df0c51-0dc9-4bb7-bfaa-2bd566dfbe73
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Номер Квартала]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Номер Месяца'
+		formatString: 0
+		lineageTag: f811cc4c-124c-4e18-a8fa-0d2aec92113a
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Номер Месяца]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Месяц
+		lineageTag: 4ad593e2-a640-4c04-9893-0faac686af69
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Месяц]
+
+		annotation SummarizationSetBy = Automatic
+
+	column День
+		formatString: 0
+		lineageTag: 81fca87d-1920-40ef-b75d-a6d930329c0d
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [День]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'День недели номер'
+		formatString: 0
+		lineageTag: 59d03fbb-b43e-488e-845d-e6ac80a64cb3
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [День недели номер]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'День недели'
+		lineageTag: 57bebeb3-9d50-40d3-a542-4be091b83254
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [День недели]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Date = calculated
+		mode: import
+		source = ```
+				
+				VAR StartDate = 
+				    MINX({
+				        min('public_clients'[registration_date]),
+				        min('public_orders'[order_date]),
+				        min('public_revenue_wb'[date]),
+				        min('public_stocks'[last_update]),
+				        min('public_sales'[sale_date]),
+				        min('public_incomes'[date]),
+				        min('public_sales_reports'[generation_date]),
+				        min('public_view_name'[date_created]),
+				        min('sales_view'[order_date])},
+				        [Value])
+				VAR EndDate = 
+				    MAXX({
+				        MAX('public_clients'[registration_date]),
+				        MAX('public_orders'[order_date]),
+				        MAX('public_revenue_wb'[date]),
+				        MAX('public_stocks'[last_update]),
+				        MAX('public_sales'[sale_date]),
+				        MAX('public_incomes'[date]),
+				        MAX('public_sales_reports'[generation_date]),
+				        MAX('public_view_name'[date_created]),
+				        MAX('sales_view'[order_date])},
+				        [Value])
+				
+				RETURN
+				ADDCOLUMNS (
+				    CALENDAR(StartDate, EndDate),
+				    "Год", YEAR([Date]),
+				    "Номер Квартала", QUARTER([Date]),
+				    "Номер Месяца", MONTH([Date]),
+				    "Месяц", FORMAT([Date], "MMMM"),
+				    "День", DAY([Date]),
+				    "День недели номер", WEEKDAY([Date], 2), -- 1 = Понедельник
+				    "День недели", FORMAT([Date], "dddd")
+				)
+				```
+
+	annotation PBI_Id = 50492a931ddb41119ce7bb981c154cf2
+

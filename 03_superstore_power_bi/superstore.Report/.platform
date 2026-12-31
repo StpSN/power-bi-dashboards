@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "superstore"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5dc0fef9-a78c-4dad-8420-cb10c2996a6e"
+  }
+}

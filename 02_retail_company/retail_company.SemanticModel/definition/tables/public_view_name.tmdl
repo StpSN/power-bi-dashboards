@@ -1,0 +1,42 @@
+table public_view_name
+	lineageTag: 95b3b637-738d-4f4a-99be-350582029e92
+
+	column view_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 6698777f-9738-43e7-8038-f2ea7a7e7a37
+		summarizeBy: sum
+		sourceColumn: view_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column view_description
+		dataType: string
+		lineageTag: 68f846d5-5ef3-47e8-ab85-c6ef4fa4bd64
+		summarizeBy: none
+		sourceColumn: view_description
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_created
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 35f8ccf9-e696-45ea-937f-958acf623f93
+		summarizeBy: none
+		sourceColumn: date_created
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition public_view_name = m
+		mode: import
+		source =
+				let
+				    Источник = MySQL.Database("49.13.21.61:3306", "Student", [ReturnSingleDatabase=true]),
+				    Student_public_view_name = Источник{[Schema="Student",Item="public_view_name"]}[Data]
+				in
+				    Student_public_view_name
+
+	annotation PBI_ResultType = Table
+

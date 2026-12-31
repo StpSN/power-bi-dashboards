@@ -1,0 +1,313 @@
+table bikeshare_trips
+	lineageTag: 325379c3-9afc-4278-983f-f52530da455b
+
+	column trip_id
+		dataType: string
+		lineageTag: 875da6fc-6b96-4e38-99c3-bbd163e10140
+		summarizeBy: none
+		sourceColumn: trip_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column duration_sec
+		dataType: int64
+		formatString: 0
+		lineageTag: 0fd265c1-ed1c-4d05-a439-a04aae52f272
+		summarizeBy: sum
+		sourceColumn: duration_sec
+
+		annotation SummarizationSetBy = Automatic
+
+	column start_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 1268f776-0390-4e6a-a3f8-be0429117f72
+		summarizeBy: none
+		sourceColumn: start_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column start_station_name
+		dataType: string
+		lineageTag: 780d888b-80e4-4200-8a46-c60d6b2fedbc
+		summarizeBy: none
+		sourceColumn: start_station_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column start_station_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: cf508e7e-fa78-4ff5-87d3-8f1f18cd96a4
+		summarizeBy: none
+		sourceColumn: start_station_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column end_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: a8be7337-549f-438f-8e5c-dfec2c6dc825
+		summarizeBy: none
+		sourceColumn: end_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column end_station_name
+		dataType: string
+		lineageTag: 2449c683-46c5-4321-946f-dcdcb880898d
+		summarizeBy: none
+		sourceColumn: end_station_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column end_station_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 524f38f3-e5fa-46e0-8813-de47dc934943
+		summarizeBy: none
+		sourceColumn: end_station_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column bike_number
+		dataType: int64
+		formatString: 0
+		lineageTag: 838a945e-e9fe-4fa5-8bea-65d69ed03a06
+		summarizeBy: none
+		sourceColumn: bike_number
+
+		annotation SummarizationSetBy = Automatic
+
+	column zip_code
+		dataType: string
+		lineageTag: d1c180ac-7607-4e20-af72-ae7ef201f298
+		summarizeBy: none
+		sourceColumn: zip_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column subscriber_type
+		dataType: string
+		isHidden
+		lineageTag: 536d20d2-d83d-4d89-9c2f-0541d543343c
+		summarizeBy: none
+		sourceColumn: subscriber_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column c_subscription_type
+		dataType: string
+		isHidden
+		lineageTag: 40b85a01-eea7-4c00-8b6e-d53c0e7b498e
+		summarizeBy: none
+		sourceColumn: c_subscription_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column start_station_latitude
+		dataType: double
+		lineageTag: add0ea5c-714c-4227-a66f-7d85c83c96d0
+		summarizeBy: none
+		sourceColumn: start_station_latitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column start_station_longitude
+		dataType: double
+		lineageTag: 1752d5f4-ff16-48b1-a89f-4176a786d573
+		summarizeBy: none
+		sourceColumn: start_station_longitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column end_station_latitude
+		dataType: double
+		lineageTag: 1dc0a5c8-ffcd-4a26-b346-0a40291ec2ad
+		summarizeBy: none
+		sourceColumn: end_station_latitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column end_station_longitude
+		dataType: double
+		lineageTag: 21e926fe-fe00-46f3-b71b-059defee5eb9
+		summarizeBy: none
+		sourceColumn: end_station_longitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column member_birth_year
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6502e428-2ad9-4a27-965f-b9aafd17302b
+		summarizeBy: none
+		sourceColumn: member_birth_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column member_gender
+		dataType: string
+		isHidden
+		lineageTag: c55e0fbe-3b2b-4616-b998-fa0a09abfa44
+		summarizeBy: none
+		sourceColumn: member_gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column bike_share_for_all_trip
+		dataType: string
+		lineageTag: 575bdb24-a801-4924-aefc-ef86513f074c
+		summarizeBy: none
+		sourceColumn: bike_share_for_all_trip
+
+		annotation SummarizationSetBy = Automatic
+
+	column start_station_geom
+		dataType: string
+		isHidden
+		lineageTag: 1b4f7f16-236c-43cb-8cfd-9c359dffb379
+		summarizeBy: none
+		sourceColumn: start_station_geom
+
+		annotation SummarizationSetBy = Automatic
+
+	column end_station_geom
+		dataType: string
+		isHidden
+		lineageTag: 85ccbb13-8278-4897-94a9-c84e115d206c
+		summarizeBy: none
+		sourceColumn: end_station_geom
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Дата начала поездки без времени: ключ связи с календарём
+	column 'Дата поездки' = DATE(YEAR(bikeshare_trips[start_date]), MONTH(bikeshare_trips[start_date]), DAY(bikeshare_trips[start_date]))
+		dataType: dateTime
+		isHidden
+		formatString: dd.MM.yyyy
+		lineageTag: 432c6da8-4c60-4a09-8a4d-edbddc61345a
+		summarizeBy: none
+
+	/// Час начала поездки, 0–23
+	column 'Час начала' = HOUR(bikeshare_trips[start_date])
+		dataType: int64
+		formatString: 0
+		lineageTag: eb4ad4f1-6638-4492-8653-04525ad920b5
+		summarizeBy: none
+
+	/// В данных два периода с разной нумерацией станций, между ними поездок нет
+	column 'Период сервиса' = IF(bikeshare_trips[start_date] < DATE(2017, 1, 1), "2013–2016", "2017–2018")
+		dataType: string
+		lineageTag: f55ee631-9a33-4201-af73-76bed1a158b7
+		summarizeBy: none
+
+	/// Номера станций после 2016 года использованы повторно, поэтому старые получают префикс old-
+	column 'Ключ станции старта' = IF(bikeshare_trips[start_date] < DATE(2017, 1, 1), "old-", "") & bikeshare_trips[start_station_id]
+		dataType: string
+		isHidden
+		lineageTag: 894eccfd-b051-4b4a-9576-1d1d0ea88835
+		summarizeBy: none
+
+	column 'Ключ станции финиша' = IF(bikeshare_trips[start_date] < DATE(2017, 1, 1), "old-", "") & bikeshare_trips[end_station_id]
+		dataType: string
+		isHidden
+		lineageTag: a044f356-f389-4382-a582-3238eec3587b
+		summarizeBy: none
+
+	column Маршрут = bikeshare_trips[start_station_name] & " → " & bikeshare_trips[end_station_name]
+		dataType: string
+		lineageTag: e881c1bb-4d98-4f0e-b8b9-34b0de02edbc
+		summarizeBy: none
+
+	/// До 2017 года тип хранится в c_subscription_type, позже — в subscriber_type
+	column 'Тип пользователя' =
+			VAR UserType =
+				IF(
+					bikeshare_trips[subscriber_type] IN { "Subscriber", "Customer" },
+					bikeshare_trips[subscriber_type],
+					bikeshare_trips[c_subscription_type]
+				)
+			RETURN
+				SWITCH(UserType, "Subscriber", "Подписчик", "Customer", "Разовый пользователь", "Не указан")
+		dataType: string
+		lineageTag: 5099e869-9b63-4239-ae88-6de24f733e44
+		summarizeBy: none
+
+	column Пол =
+			SWITCH(
+				bikeshare_trips[member_gender],
+				"Male", "Мужской",
+				"Female", "Женский",
+				"Other", "Другой",
+				"Не указан"
+			)
+		dataType: string
+		lineageTag: db43cc61-58f8-4735-9372-6fc3e3da652a
+		summarizeBy: none
+
+	/// Возраст на год поездки. Значения вне 10–90 лет считаются ошибкой ввода
+	column Возраст =
+			VAR Age = YEAR(bikeshare_trips[start_date]) - bikeshare_trips[member_birth_year]
+			RETURN
+				IF(NOT ISBLANK(bikeshare_trips[member_birth_year]) && Age >= 10 && Age <= 90, Age)
+		dataType: int64
+		formatString: 0
+		lineageTag: 58aff7d2-1b7e-48ba-aa19-91f6840f590b
+		summarizeBy: none
+
+	column 'Возрастная группа' =
+			SWITCH(
+				TRUE(),
+				ISBLANK(bikeshare_trips[Возраст]), "Не указан",
+				bikeshare_trips[Возраст] < 25, "До 25",
+				bikeshare_trips[Возраст] < 35, "25–34",
+				bikeshare_trips[Возраст] < 45, "35–44",
+				bikeshare_trips[Возраст] < 55, "45–54",
+				"55 и старше"
+			)
+		dataType: string
+		lineageTag: 77c75ff9-26c8-4220-b772-be73ab8eca37
+		summarizeBy: none
+		sortByColumn: 'Порядок возрастной группы'
+
+	column 'Порядок возрастной группы' =
+			SWITCH(
+				TRUE(),
+				ISBLANK(bikeshare_trips[Возраст]), 6,
+				bikeshare_trips[Возраст] < 25, 1,
+				bikeshare_trips[Возраст] < 35, 2,
+				bikeshare_trips[Возраст] < 45, 3,
+				bikeshare_trips[Возраст] < 55, 4,
+				5
+			)
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 73c087f5-ec44-44fc-821d-84b4ac88a310
+		summarizeBy: none
+
+	partition bikeshare_trips = m
+		mode: import
+		source =
+				let
+				    Источник = GoogleBigQuery.Database([Implementation="2.0"]),
+				    #"bigquery-public-data_Database" = Источник{[Name="bigquery-public-data",Kind="Database"]}[Data],
+				    san_francisco_bikeshare_Schema = #"bigquery-public-data_Database"{[Name="san_francisco_bikeshare",Kind="Schema"]}[Data],
+				    bikeshare_trips_Table = san_francisco_bikeshare_Schema{[Name="bikeshare_trips",Kind="Table"]}[Data]
+				in
+				    bikeshare_trips_Table
+
+	annotation PBI_ResultType = Table
+

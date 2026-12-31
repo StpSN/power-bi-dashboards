@@ -1,0 +1,87 @@
+table Меры
+	lineageTag: 1524b8f6-dca2-43a3-8776-b3222483602e
+
+	measure 'Общие продажи' = SUM('public_sales'[sale_amount])
+		lineageTag: 5bb0c408-0c08-421e-9d9e-4370e446ea45
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Общая стоимость товаров' = SUMX( 'public_sales', 'public_sales'[quantity] * RELATED('public_items'[price]))
+		lineageTag: fa6ee947-0efd-47ca-aad5-92e336824fae
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Общая прибыль' = [Общие продажи]-[Общая стоимость товаров]
+		lineageTag: a1edd170-fab6-4507-b8b2-2df7cbdecad0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Процент маржи' = DIVIDE([Общая прибыль],[Общие продажи],0)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: ef79fe3f-663e-420b-a47b-39c51aad95c2
+
+	measure 'Средняя сумма заказа' = DIVIDE([Общая прибыль], DISTINCTCOUNT('public_sales'[order_id]),0)
+		lineageTag: b6575756-32ea-4519-b74a-13297363dee2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Динамика продаж' = ```
+			
+			    VAR CurrentSales = [Общие продажи]
+			    VAR PreviousSales = CALCULATE([Общие продажи], PREVIOUSMONTH('Date'[Date]))
+			RETURN
+			    DIVIDE(CurrentSales - PreviousSales, PreviousSales)
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 2906ca28-b2f0-48b3-a26b-0d88149ad68b
+
+	measure 'Процент возвратов' = DIVIDE(COUNTROWS(Filter('public_orders', [order_status_id] = 6)), DISTINCTCOUNT('public_orders'[order_id]))
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: c35e6fcb-9d47-48b9-9624-00588477edba
+
+	measure 'Shipping to Revenue %' = DIVIDE([Total shipping cost], [Общие продажи],0)
+		formatString: 0.00000000%;-0.00000000%;0.00000000%
+		lineageTag: 18303433-8963-4a56-a5f0-a1515589a76c
+
+	measure 'Total shipping cost' =
+			
+			SUMX(
+			    'tariffs_and_shipping',
+			    'tariffs_and_shipping'[base_tariff] + 'tariffs_and_shipping'[additional_costs]
+			)
+		lineageTag: fd55f68e-4999-4716-ba14-752a94fd074e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Выручка на одного сотрудника' = DIVIDE(SUM('public_revenue_wb'[revenue_amount]),  COUNT(public_staff[staff_id]), 0)
+		lineageTag: f56acf58-5a13-4c23-a74f-4ed23509ecf2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Доля зарплат от выручки' = DIVIDE(sum('public_staff'[salary]), Sum('public_revenue_wb'[revenue_amount]), 0)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: f02fcba8-b51a-43f6-aac0-bc58411b3c2d
+
+	measure 'Средняя зарплата' = DIVIDE(sum('public_staff'[salary]), COUNT('public_staff'[staff_id]), 0)
+		formatString: #,0\ "₸";-#,0\ "₸";#,0\ "₸"
+		lineageTag: 074c768a-a9a9-4a1a-8668-5a11813b2fbf
+
+		annotation PBI_FormatHint = {"currencyCulture":"kk-KZ"}
+
+	column Column
+		formatString: 0
+		lineageTag: 2a0d6cfa-d4b4-44a1-bb22-69dec790c0f6
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Меры = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 8959f48032314ad197b740a7c4014b25
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":""}
+

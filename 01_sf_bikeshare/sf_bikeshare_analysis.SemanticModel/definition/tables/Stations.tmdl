@@ -1,0 +1,143 @@
+/// Единый справочник станций обоих периодов. Станции 2013–2016 отнесены к городам по номерам и названиям
+table Stations
+	lineageTag: 5e128898-a8a4-4be6-965e-2bb5ce970d41
+
+	column 'Ключ станции'
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 535e6edd-e5a7-42c0-ba37-4d6801a06f04
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ключ станции]
+
+	column Станция
+		dataType: string
+		lineageTag: 5eb3b103-2b2b-41f8-9819-4988afd1bce9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Станция]
+
+	column Регион
+		dataType: string
+		lineageTag: f2ecd98c-8e28-45aa-9df8-a7bbae1182ef
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Регион]
+
+	/// Для станций 2013–2016 координат в источнике нет
+	column Широта
+		dataType: double
+		lineageTag: 9892d989-dd6d-43ae-8188-f158143fe83c
+		dataCategory: Latitude
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Широта]
+
+	column Долгота
+		dataType: double
+		lineageTag: 999f3043-52b3-48dc-8819-82a97971c8d8
+		dataCategory: Longitude
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Долгота]
+
+	/// Число мест на станции. Известно только для станций из bikeshare_station_info
+	column Вместимость
+		dataType: int64
+		formatString: 0
+		lineageTag: 96334e48-8882-4afa-8c36-76df48ca797c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Вместимость]
+
+	column 'Период станции'
+		dataType: string
+		lineageTag: e055b8b8-2441-48c2-83c8-5474b47eb8fb
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Период станции]
+
+	column 'Первая поездка'
+		dataType: dateTime
+		formatString: dd.MM.yyyy
+		lineageTag: dd4ad253-8561-4be8-8809-1011f7d4bb01
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Первая поездка]
+
+	column 'Последняя поездка'
+		dataType: dateTime
+		formatString: dd.MM.yyyy
+		lineageTag: 39ecbc13-a04a-4175-a6c8-ee1ec789f9d2
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Последняя поездка]
+
+	hierarchy География
+		lineageTag: f0a96b64-9e69-4ffd-bdbc-a7a0f9eca0b5
+
+		level Регион
+			lineageTag: 83668077-8e44-42d1-88f0-a22712f7c202
+			column: Регион
+
+		level Станция
+			lineageTag: a80c459b-ee4c-4447-bc91-f7f7952b48c6
+			column: Станция
+
+	partition Stations = calculated
+		mode: import
+		source =
+				VAR TripStations =
+					GROUPBY(
+						bikeshare_trips,
+						bikeshare_trips[Ключ станции старта],
+						bikeshare_trips[start_station_id],
+						"TripName", MAXX(CURRENTGROUP(), bikeshare_trips[start_station_name]),
+						"TripLat", AVERAGEX(CURRENTGROUP(), bikeshare_trips[start_station_latitude]),
+						"TripLon", AVERAGEX(CURRENTGROUP(), bikeshare_trips[start_station_longitude]),
+						"FirstDay", MINX(CURRENTGROUP(), bikeshare_trips[Дата поездки]),
+						"LastDay", MAXX(CURRENTGROUP(), bikeshare_trips[Дата поездки])
+					)
+				RETURN
+					SELECTCOLUMNS(
+						TripStations,
+						"Ключ станции", bikeshare_trips[Ключ станции старта],
+						"Станция",
+							VAR StationKey = bikeshare_trips[Ключ станции старта]
+							VAR InfoName = MAXX(FILTER(bikeshare_station_info, bikeshare_station_info[station_id] = StationKey), bikeshare_station_info[name])
+							RETURN COALESCE(InfoName, [TripName]),
+						"Регион",
+							VAR StationKey = bikeshare_trips[Ключ станции старта]
+							VAR StationId = bikeshare_trips[start_station_id]
+							VAR IsOld = LEFT(StationKey, 4) = "old-"
+							VAR RegionId = MAXX(FILTER(bikeshare_station_info, bikeshare_station_info[station_id] = StationKey), bikeshare_station_info[region_id])
+							VAR RegionName = MAXX(FILTER(bikeshare_regions, bikeshare_regions[region_id] = RegionId), bikeshare_regions[name])
+							RETURN
+								SWITCH(
+									TRUE(),
+									IsOld && (StationId <= 16 || StationId IN { 80, 84, 88, 89 }), "San Jose",
+									IsOld && (StationId <= 26 || StationId = 83), "Redwood City",
+									IsOld && StationId <= 33, "Mountain View",
+									IsOld && StationId <= 38, "Palo Alto",
+									IsOld, "San Francisco",
+									NOT ISBLANK(RegionId) && NOT ISBLANK(RegionName), RegionName,
+									[TripLat] < 37.5, "San Jose",
+									[TripLon] < -122.35, "San Francisco",
+									[TripLat] > 37.845, "Berkeley",
+									"Oakland"
+								),
+						"Широта",
+							VAR StationKey = bikeshare_trips[Ключ станции старта]
+							RETURN COALESCE(MAXX(FILTER(bikeshare_station_info, bikeshare_station_info[station_id] = StationKey), bikeshare_station_info[lat]), [TripLat]),
+						"Долгота",
+							VAR StationKey = bikeshare_trips[Ключ станции старта]
+							RETURN COALESCE(MAXX(FILTER(bikeshare_station_info, bikeshare_station_info[station_id] = StationKey), bikeshare_station_info[lon]), [TripLon]),
+						"Вместимость",
+							VAR StationKey = bikeshare_trips[Ключ станции старта]
+							RETURN MAXX(FILTER(bikeshare_station_info, bikeshare_station_info[station_id] = StationKey), bikeshare_station_info[capacity]),
+						"Период станции", IF(LEFT(bikeshare_trips[Ключ станции старта], 4) = "old-", "2013–2016", "2017–2018"),
+						"Первая поездка", [FirstDay],
+						"Последняя поездка", [LastDay]
+					)
+

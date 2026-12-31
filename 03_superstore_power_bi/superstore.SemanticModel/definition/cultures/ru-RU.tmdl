@@ -1,0 +1,5015 @@
+cultureInfo ru-RU
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "sample__Superstore_Order": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sample - Superstore_Order": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sample Superstore_Order": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.category": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Category"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "category": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "classification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.city": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "City"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "city": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "metropolis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "municipality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "town": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "metropolitan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.country_region": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Country/Region"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "country/region": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "country": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "country region": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "country/ location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.846
+			          }
+			        },
+			        {
+			          "country location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.833
+			          }
+			        },
+			        {
+			          "country/ province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "country province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "country/ area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "country/ district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "country/ section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "country/ zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "country/ continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "nation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.customer_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Customer ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "customer ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "customer": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "customer identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "customer identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "customer identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "user": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "buyer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "purchaser": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "shopper": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.customer_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Customer Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "customer name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "customer": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "user": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "buyer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "purchaser": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "shopper": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "customer nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "customer title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "customer label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.order_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Order Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "order date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "order moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "order period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "sample__Superstore_Order.order_date.иерархия_дат": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "VariationSource": "Order Date",
+			          "VariationSet": "Изменение",
+			          "Hierarchy": "Иерархия дат"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "иерархия дат": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.order_date.год": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "VariationSource": "Order Date",
+			          "VariationSet": "Изменение",
+			          "Hierarchy": "Иерархия дат",
+			          "HierarchyLevel": "Год"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "год": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "order date год": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "order moment год": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "order period год": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.order_date.квартал": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "VariationSource": "Order Date",
+			          "VariationSet": "Изменение",
+			          "Hierarchy": "Иерархия дат",
+			          "HierarchyLevel": "Квартал"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "квартал": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "order date квартал": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "order moment квартал": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "order period квартал": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.order_date.месяц": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "VariationSource": "Order Date",
+			          "VariationSet": "Изменение",
+			          "Hierarchy": "Иерархия дат",
+			          "HierarchyLevel": "Месяц"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "месяц": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "order date месяц": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "order moment месяц": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "order period месяц": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.order_date.день": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "VariationSource": "Order Date",
+			          "VariationSet": "Изменение",
+			          "Hierarchy": "Иерархия дат",
+			          "HierarchyLevel": "День"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "день": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "order date день": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "order moment день": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "order period день": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.order_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Order ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "order ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "order": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "order identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "order identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "order identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "order credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "instruction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "direction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "edict": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "command": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "directive": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "demand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.postal_code": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Postal Code"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "postal code": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "postal id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "postal key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.product_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Product ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "product ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "product": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "product identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "product identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "product identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "artifact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "product credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "item": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "merchandise": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "produce": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "artifact id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "item id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.product_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Product Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "product name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "product": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "artifact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "product nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "product title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "product label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "product tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "item": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "merchandise": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "produce": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "artifact name": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "item name": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.region": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Region"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "region": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.818
+			          }
+			        },
+			        {
+			          "province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.row_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Row ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "row ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "row": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "row identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "row identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "row identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "row credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "line id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.segment": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Segment"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "segment": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "division": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "subdivision": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "sector": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "bit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "fragment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "part": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "piece": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "portion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "slice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.ship_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Ship Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ship date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "ship moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "ship period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "sample__Superstore_Order.ship_date.иерархия_дат": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "VariationSource": "Ship Date",
+			          "VariationSet": "Изменение",
+			          "Hierarchy": "Иерархия дат"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "иерархия дат": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.ship_date.год": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "VariationSource": "Ship Date",
+			          "VariationSet": "Изменение",
+			          "Hierarchy": "Иерархия дат",
+			          "HierarchyLevel": "Год"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "год": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ship date год": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ship moment год": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "ship period год": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.ship_date.квартал": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "VariationSource": "Ship Date",
+			          "VariationSet": "Изменение",
+			          "Hierarchy": "Иерархия дат",
+			          "HierarchyLevel": "Квартал"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "квартал": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ship date квартал": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ship moment квартал": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "ship period квартал": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.ship_date.месяц": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "VariationSource": "Ship Date",
+			          "VariationSet": "Изменение",
+			          "Hierarchy": "Иерархия дат",
+			          "HierarchyLevel": "Месяц"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "месяц": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ship date месяц": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ship moment месяц": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "ship period месяц": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.ship_date.день": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "VariationSource": "Ship Date",
+			          "VariationSet": "Изменение",
+			          "Hierarchy": "Иерархия дат",
+			          "HierarchyLevel": "День"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "день": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ship date день": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ship moment день": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "ship period день": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.ship_mode": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Ship Mode"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ship mode": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mode": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "ship manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ship method": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ship genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "method": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "ship style": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "ship mean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "ship approach": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "ship type": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.ship_status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Ship Status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ship status": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "status": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "ship category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "ship importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "ship prestige": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "ship prominence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "prestige": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "prominence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "ship condition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "ship class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "ship grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.state": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "State"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "state": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "territory": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "nation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "condition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.subcategory": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Sub-Category"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sub-category": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sub category": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "sub-classification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "sub classification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "sub-class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "sub-group": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "sub-type": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "sub-grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "sub-kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "sub class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sub group": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sub type": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.day_to_ship_actual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Days to Ship Actual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "day to ship actual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "day to ship real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "day to ship existent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "day to ship tangible": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.day_to_ship_scheduled": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Days to Ship Scheduled"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "day to ship scheduled": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.discount": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Discount"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "discount": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "reduction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "markdown": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "concession": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "deduction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "rebate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.profit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Profit"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "profit": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "income": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "turnover": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "return": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "yield": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "advantage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "gain": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "benefit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "use": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "reward": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.quantity": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Quantity"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quantity": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "magnitude": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "size": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "capacity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "mass": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.sale": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sale": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "auction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "transaction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "deal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "trade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "vending": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "retailing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "selling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.sales_forecast": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Sales Forecast"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sales forecast": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sale forecast": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "forecast": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "sale prediction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "sale projection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "prediction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "projection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "sale report": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sale estimate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "report": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "estimate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order.product_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sample - Superstore_Orders",
+			          "ConceptualProperty": "Product Type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "product type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "type": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "product category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "product genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "product manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "product variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "product brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "product class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "product kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "меры": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "меры": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "меры.column": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Column"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "column": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pilaster": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pillar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "post": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "support": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "stake": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "pole": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "buttress": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "underpinning": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "contribution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "меры.коэффициент_прибыли": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Коэффициент прибыли"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "коэффициент прибыли": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Коэф. прибыли": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "меры.прибыль_на_заказ": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Прибыль на заказ"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "прибыль на заказ": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "меры.cредняя_скидка": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Меры",
+			          "ConceptualProperty": "Cредняя скидка"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cредняя скидка": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "sample__Superstore_Order_ship_date_иерархия_дат_has_sample__Superstore_Order_ship_date_месяц": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.ship_date.иерархия_дат": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.иерархия_дат"
+			          }
+			        },
+			        "sample__Superstore_Order.ship_date.месяц": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.месяц"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date.иерархия_дат"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.месяц"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "иерархия_дат_have_месяц"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_ship_date_иерархия_дат_has_sample__Superstore_Order_ship_date_квартал": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.ship_date.иерархия_дат": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.иерархия_дат"
+			          }
+			        },
+			        "sample__Superstore_Order.ship_date.квартал": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.квартал"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date.иерархия_дат"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.квартал"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "иерархия_дат_have_квартал"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_ship_date_иерархия_дат_has_sample__Superstore_Order_ship_date_год": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.ship_date.иерархия_дат": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.иерархия_дат"
+			          }
+			        },
+			        "sample__Superstore_Order.ship_date.год": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.год"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date.иерархия_дат"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.год"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "иерархия_дат_have_год"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_ship_date_has_иерархия_дат": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.ship_date": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date"
+			          }
+			        },
+			        "sample__Superstore_Order.ship_date.иерархия_дат": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.иерархия_дат"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.иерархия_дат"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ship_dates_have_иерархия_дат"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_order_date_месяц_has_sample__Superstore_Order_order_date_день": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.order_date.месяц": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.месяц"
+			          }
+			        },
+			        "sample__Superstore_Order.order_date.день": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.день"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date.месяц"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.день"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "месяц_have_день"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date.день"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.месяц"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "день_have_месяц"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date.день"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.месяц"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "день_are_in_месяц"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_order_date_квартал_has_sample__Superstore_Order_order_date_месяц": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.order_date.квартал": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.квартал"
+			          }
+			        },
+			        "sample__Superstore_Order.order_date.месяц": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.месяц"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date.квартал"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.месяц"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "квартал_have_месяц"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date.месяц"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.квартал"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "месяц_have_квартал"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date.месяц"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.квартал"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "месяц_are_in_квартал"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_order_date_год_has_sample__Superstore_Order_order_date_квартал": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.order_date.год": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.год"
+			          }
+			        },
+			        "sample__Superstore_Order.order_date.квартал": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.квартал"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date.год"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.квартал"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "год_have_квартал"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date.квартал"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.год"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "квартал_have_год"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date.квартал"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.год"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "квартал_are_in_год"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_order_date_иерархия_дат_has_sample__Superstore_Order_order_date_день": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.order_date.иерархия_дат": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.иерархия_дат"
+			          }
+			        },
+			        "sample__Superstore_Order.order_date.день": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.день"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date.иерархия_дат"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.день"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "иерархия_дат_have_день"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_order_date_иерархия_дат_has_sample__Superstore_Order_order_date_месяц": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.order_date.иерархия_дат": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.иерархия_дат"
+			          }
+			        },
+			        "sample__Superstore_Order.order_date.месяц": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.месяц"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date.иерархия_дат"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.месяц"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "иерархия_дат_have_месяц1"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_order_date_иерархия_дат_has_sample__Superstore_Order_order_date_квартал": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.order_date.иерархия_дат": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.иерархия_дат"
+			          }
+			        },
+			        "sample__Superstore_Order.order_date.квартал": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.квартал"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date.иерархия_дат"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.квартал"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "иерархия_дат_have_квартал1"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_order_date_иерархия_дат_has_sample__Superstore_Order_order_date_год": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.order_date.иерархия_дат": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.иерархия_дат"
+			          }
+			        },
+			        "sample__Superstore_Order.order_date.год": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.год"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date.иерархия_дат"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.год"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "иерархия_дат_have_год1"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_order_date_has_иерархия_дат": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.order_date": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date"
+			          }
+			        },
+			        "sample__Superstore_Order.order_date.иерархия_дат": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date.иерархия_дат"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.order_date"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date.иерархия_дат"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "order_dates_have_иерархия_дат"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_меры_cредняя_скидка": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "меры.cредняя_скидка": {
+			          "Target": {
+			            "Entity": "меры.cредняя_скидка"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "меры.cредняя_скидка"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_cредняя_скидка"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_меры_прибыль_на_заказ": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "меры.прибыль_на_заказ": {
+			          "Target": {
+			            "Entity": "меры.прибыль_на_заказ"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "меры.прибыль_на_заказ"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_прибыль_на_заказ"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_меры_коэффициент_прибыли": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "меры.коэффициент_прибыли": {
+			          "Target": {
+			            "Entity": "меры.коэффициент_прибыли"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "меры.коэффициент_прибыли"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_коэффициент_прибыли"
+			        }
+			      ]
+			    },
+			    "меры_has_column": {
+			      "Binding": {
+			        "ConceptualEntity": "Меры"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "меры": {
+			          "Target": {
+			            "Entity": "меры"
+			          }
+			        },
+			        "меры.column": {
+			          "Target": {
+			            "Entity": "меры.column"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "меры"
+			            },
+			            "Object": {
+			              "Role": "меры.column"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "меры_have_columns"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_product_type": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.product_type": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.product_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.product_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_product_types"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_sales_forecast": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.sales_forecast": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.sales_forecast"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.sales_forecast"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_sales_forecasts"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "sample__Superstore_Order.sales_forecast"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sales_forecast_indicates_how_expensive_sample__Superstore_Orders_are"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_sale": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.sale": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.sale"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.sale"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_sales"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "sample__Superstore_Order.sale"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sale_indicates_how_expensive_sample__Superstore_Orders_are"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_quantity": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.quantity": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.quantity"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.quantity"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_quantities"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_profit": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.profit": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.profit"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.profit"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_profits"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "sample__Superstore_Order.profit"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "profit_indicates_how_expensive_sample__Superstore_Orders_are"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_discount": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.discount": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.discount"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.discount"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_discounts"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_day_to_ship_scheduled": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.day_to_ship_scheduled": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.day_to_ship_scheduled"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.day_to_ship_scheduled"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_day_to_ship_scheduled"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_day_to_ship_actual": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.day_to_ship_actual": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.day_to_ship_actual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.day_to_ship_actual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_day_to_ship_actual"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_subcategory": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.subcategory": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.subcategory"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.subcategory"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_subcategories"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_state": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.state": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.state"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.state"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_states"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_ship_status": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.ship_status": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_status"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_status"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_ship_statuses"
+			        },
+			        {
+			          "DynamicAdjective": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Adjective": {
+			              "Role": "sample__Superstore_Order.ship_status"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ship_statuses_describe_sample__Superstore_Orders"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_ship_mode": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.ship_mode": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_mode"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_mode"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_ship_modes"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_ship_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.ship_date": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_ship_dates"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_segment": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.segment": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.segment"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.segment"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_segments"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_row_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.row_ID": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.row_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.row_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_row_ID"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_region": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.region": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.region"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_regions"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_product_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.product_name": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.product_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.product_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_product_names"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_product_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.product_ID": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.product_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.product_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_product_ID"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_postal_code": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.postal_code": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.postal_code"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.postal_code"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_postal_codes"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_order_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.order_ID": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_order_ID"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_order_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.order_date": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.order_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_order_dates"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_customer_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.customer_name": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.customer_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.customer_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_customer_names"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_customer_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.customer_ID": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.customer_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.customer_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_customer_ID"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_country_region": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.country_region": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.country_region"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.country_region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_country_regions"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_city": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.city": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.city"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.city"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_cities"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_has_category": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.category": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.category"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.category"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_have_categories"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_in_state": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.state": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.state"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "sample__Superstore_Order.state"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "sample__Superstore_Order.state"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_are_in_states"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_in_region": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.region": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.region"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "sample__Superstore_Order.region"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "sample__Superstore_Order.region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_are_in_regions"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_in_country_region": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.country_region": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.country_region"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "sample__Superstore_Order.country_region"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "sample__Superstore_Order.country_region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_are_in_country_regions"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_in_city": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.city": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.city"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "sample__Superstore_Order.city"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "sample__Superstore_Order.city"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sample__Superstore_Orders_are_in_cities"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_is_shipped_on_ship_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.ship_date": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "When": {
+			          "Role": "sample__Superstore_Order.ship_date"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Verb": {
+			            "Verbs": [
+			              {
+			                "ship": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "sample__Superstore_Order"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.9,
+			          "ID": "sample__Superstore_Orders_are_shipped_on_ship_dates"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_is_ordered_on_order_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order"
+			          }
+			        },
+			        "sample__Superstore_Order.order_date": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.order_date"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "When": {
+			          "Role": "sample__Superstore_Order.order_date"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Verb": {
+			            "Verbs": [
+			              {
+			                "order": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "sample__Superstore_Order"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.9,
+			          "ID": "sample__Superstore_Orders_are_ordered_on_order_dates"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_ship_date_иерархия_дат_has_sample__Superstore_Order_ship_date_день": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.ship_date.иерархия_дат": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.иерархия_дат"
+			          }
+			        },
+			        "sample__Superstore_Order.ship_date.день": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.день"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date.иерархия_дат"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.день"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "иерархия_дат_have_день1"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_ship_date_год_has_sample__Superstore_Order_ship_date_квартал": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.ship_date.год": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.год"
+			          }
+			        },
+			        "sample__Superstore_Order.ship_date.квартал": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.квартал"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date.год"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.квартал"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "год_have_квартал1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date.квартал"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.год"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "квартал_have_год1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date.квартал"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.год"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "квартал_are_in_год1"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_ship_date_квартал_has_sample__Superstore_Order_ship_date_месяц": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.ship_date.квартал": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.квартал"
+			          }
+			        },
+			        "sample__Superstore_Order.ship_date.месяц": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.месяц"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date.квартал"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.месяц"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "квартал_have_месяц1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date.месяц"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.квартал"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "месяц_have_квартал1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date.месяц"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.квартал"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "месяц_are_in_квартал1"
+			        }
+			      ]
+			    },
+			    "sample__Superstore_Order_ship_date_месяц_has_sample__Superstore_Order_ship_date_день": {
+			      "Binding": {
+			        "ConceptualEntity": "Sample - Superstore_Orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sample__Superstore_Order.ship_date.месяц": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.месяц"
+			          }
+			        },
+			        "sample__Superstore_Order.ship_date.день": {
+			          "Target": {
+			            "Entity": "sample__Superstore_Order.ship_date.день"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date.месяц"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.день"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "месяц_have_день1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date.день"
+			            },
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.месяц"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "день_have_месяц1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "sample__Superstore_Order.ship_date.день"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "sample__Superstore_Order.ship_date.месяц"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "день_are_in_месяц1"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

@@ -1,0 +1,39 @@
+table public_order_status
+	lineageTag: b0213e48-ed79-4644-b53d-4097184feb1c
+
+	column status_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 7e189c79-c8f9-4830-a803-f91e6dc49d46
+		summarizeBy: none
+		sourceColumn: status_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column status_name
+		dataType: string
+		lineageTag: 3e14850c-ba43-47a6-bd82-765c50299ebd
+		summarizeBy: none
+		sourceColumn: status_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column description
+		dataType: string
+		lineageTag: a8396d41-fe1c-4003-9808-9d3a86d35c12
+		summarizeBy: none
+		sourceColumn: description
+
+		annotation SummarizationSetBy = Automatic
+
+	partition public_order_status = m
+		mode: import
+		source =
+				let
+				    Источник = MySQL.Database("49.13.21.61:3306", "Student", [ReturnSingleDatabase=true]),
+				    Student_public_order_status = Источник{[Schema="Student",Item="public_order_status"]}[Data]
+				in
+				    Student_public_order_status
+
+	annotation PBI_ResultType = Table
+

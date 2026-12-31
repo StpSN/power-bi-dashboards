@@ -1,0 +1,59 @@
+table tariffs_and_shipping
+	lineageTag: 0e18108c-9bad-48d1-a678-0e6f5ca0a706
+
+	column tariff_id
+		dataType: int64
+		formatString: 0
+		lineageTag: a8509444-b6de-49e8-93d0-228500e70b50
+		summarizeBy: sum
+		sourceColumn: tariff_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column shipping_method
+		dataType: string
+		lineageTag: 4275ec87-b484-4226-a559-fea2fc858871
+		summarizeBy: none
+		sourceColumn: shipping_method
+
+		annotation SummarizationSetBy = Automatic
+
+	column base_tariff
+		dataType: double
+		lineageTag: ff1b711b-9e46-4729-a8eb-04d3f488304b
+		summarizeBy: sum
+		sourceColumn: base_tariff
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column additional_costs
+		dataType: double
+		lineageTag: 148674ff-4ffc-402d-9e7a-49ca5f20daec
+		summarizeBy: sum
+		sourceColumn: additional_costs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column region
+		dataType: string
+		lineageTag: 54a4e495-dd4a-40ac-bb0e-88656ba2fbff
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	partition tariffs_and_shipping = m
+		mode: import
+		source =
+				let
+				    Источник = MySQL.Database("49.13.21.61:3306", "Student", [ReturnSingleDatabase=true]),
+				    Student_tariffs_and_shipping = Источник{[Schema="Student",Item="tariffs_and_shipping"]}[Data]
+				in
+				    Student_tariffs_and_shipping
+
+	annotation PBI_ResultType = Table
+

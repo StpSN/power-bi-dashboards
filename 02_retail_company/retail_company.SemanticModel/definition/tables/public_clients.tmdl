@@ -1,0 +1,92 @@
+table public_clients
+	lineageTag: e7aabb2d-2512-47eb-99b6-66cee28c9d6c
+
+	column client_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 0d12b6df-8f68-433a-9f72-647189e1a2c8
+		summarizeBy: none
+		sourceColumn: client_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column first_name
+		dataType: string
+		lineageTag: 686b3dbf-a9c0-46d7-a855-747b85d73e7c
+		summarizeBy: none
+		sourceColumn: first_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column last_name
+		dataType: string
+		lineageTag: 838b61d5-c334-48a8-8ad7-db5ebde664f2
+		summarizeBy: none
+		sourceColumn: last_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column phone
+		dataType: string
+		lineageTag: a4cac5f4-daa5-4e30-bf49-cd4eed943f37
+		summarizeBy: none
+		sourceColumn: phone
+
+		annotation SummarizationSetBy = Automatic
+
+	column email
+		dataType: string
+		lineageTag: 2a7af2f9-f0fa-441a-a22d-65e1b72ed64b
+		summarizeBy: none
+		sourceColumn: email
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: 6d9c2523-8c01-45a2-9860-903c6a76ca78
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: ab6396c7-34f3-4d89-a873-829adf8e4257
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column registration_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 58dfd43a-7326-4c0b-96e3-5508be8015f4
+		summarizeBy: none
+		sourceColumn: registration_date
+
+		variation Изменение
+			isDefault
+			relationship: c00799c4-f7da-4fd6-a74f-4639438419be
+			defaultHierarchy: LocalDateTable_94d5dedc-4899-4b10-8786-65cc71453ec1.'Иерархия дат'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition public_clients = m
+		mode: import
+		source =
+				let
+				    Источник = MySQL.Database("49.13.21.61:3306", "Student", [ReturnSingleDatabase=true]),
+				    Student_public_clients = Источник{[Schema="Student",Item="public_clients"]}[Data],
+				    #"Замененное значение" = Table.ReplaceValue(Student_public_clients,"Nur-Sultan","Astana",Replacer.ReplaceText,{"city"}),
+				    #"Сортированные строки" = Table.Sort(#"Замененное значение",{{"region", Order.Ascending}}),
+				    #"Замененное значение1" = Table.ReplaceValue(#"Сортированные строки","Astana","Akmola Region",Replacer.ReplaceText,{"region"})
+				in
+				    #"Замененное значение1"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Навигация
+

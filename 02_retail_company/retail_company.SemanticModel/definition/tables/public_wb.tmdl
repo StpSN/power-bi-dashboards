@@ -1,0 +1,53 @@
+table public_wb
+	lineageTag: b7c87213-0a81-4465-9527-eb7a956df65c
+
+	column warehouse_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 942e85dd-aa7a-46e0-af07-9b41cade76e0
+		summarizeBy: none
+		sourceColumn: warehouse_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column warehouse_name
+		dataType: string
+		lineageTag: cbebd33a-99a6-497d-8753-559b1de3cdfa
+		summarizeBy: none
+		sourceColumn: warehouse_name
+		sortByColumn: warehouse_id
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column location_city
+		dataType: string
+		lineageTag: 5c1cba83-ce8b-4dca-895d-d216ba4be357
+		summarizeBy: none
+		sourceColumn: location_city
+
+		annotation SummarizationSetBy = Automatic
+
+	column location_region
+		dataType: string
+		lineageTag: 93dcaef5-0d6e-4c10-9e0d-55889b0a88b8
+		summarizeBy: none
+		sourceColumn: location_region
+
+		annotation SummarizationSetBy = Automatic
+
+	partition public_wb = m
+		mode: import
+		source =
+				let
+				    Источник = MySQL.Database("49.13.21.61:3306", "Student", [ReturnSingleDatabase=true]),
+				    Student_public_wb = Источник{[Schema="Student",Item="public_wb"]}[Data],
+				    #"Замененное значение" = Table.ReplaceValue(Student_public_wb,"Nur-Sultan","Astana",Replacer.ReplaceText,{"location_city"})
+				in
+				    #"Замененное значение"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Навигация
+

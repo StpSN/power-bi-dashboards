@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainerMobileState/2.3.0/schema.json",
+  "position": {
+    "x": 109,
+    "y": 313,
+    "z": 16000,
+    "height": 66,
+    "width": 105,
+    "tabOrder": 16000
+  },
+  "objects": {
+    "valueAxis": [],
+    "categoryAxis": [],
+    "lineStyles": [],
+    "dataPoint": [
+      {
+        "properties": {
+          "fill": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "ThemeDataColor": {
+                    "ColorId": 3,
+                    "Percent": 0.4
+                  }
+                }
+              }
+            }
+          }
+        },
+        "selector": {
+          "metadata": "Меры.Cредняя скидка"
+        }
+      }
+    ]
+  }
+}

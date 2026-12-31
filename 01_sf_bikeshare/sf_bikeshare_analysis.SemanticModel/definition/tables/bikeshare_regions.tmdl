@@ -1,0 +1,36 @@
+table bikeshare_regions
+	isHidden
+	lineageTag: fada83f3-9221-439d-a3d9-e6179b535be5
+
+	column region_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 603f1c9c-4af2-49b0-bdcd-ff13afa53bb1
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column name
+		dataType: string
+		lineageTag: 2ef969c8-d478-4e7c-b207-ffe6ddb14c54
+		summarizeBy: none
+		sourceColumn: name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition bikeshare_regions = m
+		mode: import
+		source =
+				let
+				    Источник = GoogleBigQuery.Database([Implementation="2.0"]),
+				    #"bigquery-public-data_Database" = Источник{[Name="bigquery-public-data",Kind="Database"]}[Data],
+				    san_francisco_bikeshare_Schema = #"bigquery-public-data_Database"{[Name="san_francisco_bikeshare",Kind="Schema"]}[Data],
+				    bikeshare_regions_Table = san_francisco_bikeshare_Schema{[Name="bikeshare_regions",Kind="Table"]}[Data]
+				in
+				    bikeshare_regions_Table
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

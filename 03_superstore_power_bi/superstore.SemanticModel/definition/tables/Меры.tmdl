@@ -1,0 +1,35 @@
+table Меры
+	lineageTag: af3db4ad-6d30-4b3b-9d31-c6ea64ee21a0
+
+	measure 'Коэффициент прибыли' = SUM('Sample - Superstore_Orders'[Profit])/Sum('Sample - Superstore_Orders'[Sales])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: cc47305e-dfd1-4569-a9a2-3725fdba39c3
+
+	measure 'Прибыль на заказ' = Sum('Sample - Superstore_Orders'[Profit])/DISTINCTCOUNT('Sample - Superstore_Orders'[Order ID])
+		lineageTag: cc6ced0b-7d1f-4a0e-8766-b9b31038b038
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Cредняя скидка' = AVERAGE('Sample - Superstore_Orders'[Discount])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: e15968f2-40dd-42d4-bf62-9ef156ac833c
+
+	column Column
+		formatString: 0
+		lineageTag: 2eda936c-868b-42f0-b0f3-767892d1fae2
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Меры = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = b265e72abafb4e629051afdc98c2eff7
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":null}
+
+	annotation 277cc1b9-af89-4597-8e15-cacc25c0886b = Чтобы использовать специальные символы в имени вычисляемой таблицы, заключите все имя в скобки ( [] ) и добавьте символ ] ко всем закрывающим скобкам в имени.
+

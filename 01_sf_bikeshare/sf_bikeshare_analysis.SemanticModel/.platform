@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "sf_bikeshare_analysis"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2707c3f9-6bef-42f5-acf3-87cd39c3587d"
+  }
+}

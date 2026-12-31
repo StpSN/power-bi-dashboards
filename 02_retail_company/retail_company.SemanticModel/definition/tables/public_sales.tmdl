@@ -1,0 +1,76 @@
+table public_sales
+	lineageTag: 277ccea3-c9cd-4555-9ebd-4cbc1a2693f0
+
+	column sale_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 89f45807-eded-4260-8461-cfa5ed07ed04
+		summarizeBy: sum
+		sourceColumn: sale_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 2cb00d1f-c742-4f00-aa48-52159c1833f9
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column sale_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 9adc973f-715a-499d-8fc5-d6d5efbd1ef2
+		summarizeBy: none
+		sourceColumn: sale_date
+
+		variation Изменение
+			isDefault
+			relationship: 9640fd0d-ebe7-4af0-8a67-d955eb2eea58
+			defaultHierarchy: LocalDateTable_eb985169-2d52-4efb-b6d3-f800834056cd.'Иерархия дат'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column item_id
+		dataType: int64
+		formatString: 0
+		lineageTag: f1de46a7-df02-47c5-8dfb-703d26bdb583
+		summarizeBy: none
+		sourceColumn: item_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: 2dbf4b0d-8acf-43e1-9396-aebae528c376
+		summarizeBy: sum
+		sourceColumn: quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column sale_amount
+		dataType: double
+		lineageTag: 591a9bc4-7e7c-438e-b775-9e1ef4601e15
+		summarizeBy: sum
+		sourceColumn: sale_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition public_sales = m
+		mode: import
+		source =
+				let
+				    Источник = MySQL.Database("49.13.21.61:3306", "Student", [ReturnSingleDatabase=true]),
+				    Student_public_sales = Источник{[Schema="Student",Item="public_sales"]}[Data]
+				in
+				    Student_public_sales
+
+	annotation PBI_ResultType = Table
+

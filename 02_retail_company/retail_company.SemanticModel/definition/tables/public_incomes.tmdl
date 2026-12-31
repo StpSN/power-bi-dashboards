@@ -1,0 +1,65 @@
+table public_incomes
+	lineageTag: 7a7c92cc-c5cc-4636-8273-819c05cce345
+
+	column income_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 1158483c-daa9-4e59-ae13-a35b36d1c92c
+		summarizeBy: sum
+		sourceColumn: income_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 6ac065f6-c87b-4bf6-87e8-151dbeda6847
+		summarizeBy: none
+		sourceColumn: date
+
+		variation Изменение
+			isDefault
+			relationship: bd60956b-c583-4e5b-9894-169709d6eb1f
+			defaultHierarchy: LocalDateTable_89778c7d-f7ea-4a41-be20-b6b3e5011222.'Иерархия дат'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column region
+		dataType: string
+		lineageTag: 433f8aad-0f75-47c8-8de4-f6b567603821
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_income
+		dataType: double
+		lineageTag: 7998d583-61ce-4c56-95ff-67378dd58286
+		summarizeBy: sum
+		sourceColumn: total_income
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column currency
+		dataType: string
+		lineageTag: 39cb03c7-2b1f-4a16-906e-430547130e6a
+		summarizeBy: none
+		sourceColumn: currency
+
+		annotation SummarizationSetBy = Automatic
+
+	partition public_incomes = m
+		mode: import
+		source =
+				let
+				    Источник = MySQL.Database("49.13.21.61:3306", "Student", [ReturnSingleDatabase=true]),
+				    Student_public_incomes = Источник{[Schema="Student",Item="public_incomes"]}[Data]
+				in
+				    Student_public_incomes
+
+	annotation PBI_ResultType = Table
+

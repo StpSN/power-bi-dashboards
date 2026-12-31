@@ -1,0 +1,87 @@
+table sales_view
+	lineageTag: 52d84092-e4cd-4af8-941c-d4872c412759
+
+	column order_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 3a4e5413-aa22-43b3-911f-e19d77e8849c
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 87b233e2-c01e-48a8-8c82-615d89a4ae7a
+		summarizeBy: none
+		sourceColumn: order_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column city
+		dataType: string
+		lineageTag: ebc44a02-413c-4bd5-a330-58fda8d9e64c
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: e1c31b9b-b879-4dcf-b671-5dc91066b85b
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column sale_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 12783153-428e-47e3-849b-7b5061366101
+		summarizeBy: sum
+		sourceColumn: sale_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column item_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 8446647a-0229-4391-8d97-8feed646e27a
+		summarizeBy: sum
+		sourceColumn: item_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: cdf13443-6468-4025-b66d-be7adb484384
+		summarizeBy: sum
+		sourceColumn: quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_amount
+		dataType: double
+		lineageTag: 8143f869-e8c8-4904-9dc3-dd403abf1ae1
+		summarizeBy: sum
+		sourceColumn: total_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition sales_view = m
+		mode: import
+		source =
+				let
+				    Источник = MySQL.Database("49.13.21.61:3306", "Student", [ReturnSingleDatabase=true]),
+				    Student_sales_view = Источник{[Schema="Student",Item="sales_view"]}[Data]
+				in
+				    Student_sales_view
+
+	annotation PBI_ResultType = Table
+

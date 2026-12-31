@@ -1,0 +1,49 @@
+table sales_summary
+	lineageTag: 175b7ea4-08fa-4367-be75-b68f9cfc57e1
+
+	column order_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: a9106ee8-ea4f-4e76-b268-09f6df5b3f74
+		summarizeBy: none
+		sourceColumn: order_date
+
+		variation Изменение
+			isDefault
+			relationship: 73a1e67c-0659-4a9f-8d86-ef104794e63e
+			defaultHierarchy: LocalDateTable_582a1677-2aed-4e31-8ab7-c2aab56f009c.'Иерархия дат'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column client_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 67f6a39c-5bb3-403b-a2ac-43a17004d357
+		summarizeBy: none
+		sourceColumn: client_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_amount
+		dataType: double
+		lineageTag: 6648fe1c-9389-4c2e-b530-e8a353cb0502
+		summarizeBy: sum
+		sourceColumn: total_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition sales_summary = m
+		mode: import
+		source =
+				let
+				    Источник = MySQL.Database("49.13.21.61:3306", "Student", [ReturnSingleDatabase=true]),
+				    Student_sales_summary = Источник{[Schema="Student",Item="sales_summary"]}[Data]
+				in
+				    Student_sales_summary
+
+	annotation PBI_ResultType = Table
+

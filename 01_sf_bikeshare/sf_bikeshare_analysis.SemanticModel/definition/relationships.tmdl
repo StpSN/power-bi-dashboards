@@ -1,0 +1,21 @@
+relationship AutoDetected_a9b9bcd7-ad88-4743-9309-fbdfe983c3e5
+	fromColumn: bikeshare_station_info.region_id
+	toColumn: bikeshare_regions.region_id
+
+relationship 760a0b4f-4f63-e476-e2a1-ac51b687c547
+	fromColumn: bikeshare_trips.'Ключ станции старта'
+	toColumn: Stations.'Ключ станции'
+
+relationship 3f1d7c52-8e0b-4a7e-9c64-1b2a5d9e7f10
+	isActive: false
+	fromColumn: bikeshare_trips.'Ключ станции финиша'
+	toColumn: Stations.'Ключ станции'
+
+relationship 5a9c2e84-6d13-4f3b-b7a8-2c4e6f8a0b21
+	fromColumn: Stations.'Ключ станции'
+	toColumn: bikeshare_station_info.station_id
+
+relationship 7b4e1f96-2c58-4d0a-8e35-3d5f7a9b1c32
+	fromColumn: bikeshare_trips.'Дата поездки'
+	toColumn: Dates.Date
+

@@ -1,0 +1,135 @@
+relationship f70e5735-bc57-4969-93db-fc984132df66
+	joinOnDateBehavior: datePartOnly
+	fromColumn: nomenclature_reference.created_at
+	toColumn: LocalDateTable_f7119680-60d2-46e9-af59-af8ea723b174.Date
+
+relationship 73a1e67c-0659-4a9f-8d86-ef104794e63e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: sales_summary.order_date
+	toColumn: LocalDateTable_582a1677-2aed-4e31-8ab7-c2aab56f009c.Date
+
+relationship c00799c4-f7da-4fd6-a74f-4639438419be
+	joinOnDateBehavior: datePartOnly
+	fromColumn: public_clients.registration_date
+	toColumn: LocalDateTable_94d5dedc-4899-4b10-8786-65cc71453ec1.Date
+
+relationship 67a2a1ee-61c0-4be1-a346-b04b4c7fea2c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: public_stocks.last_update
+	toColumn: LocalDateTable_cc733bca-e15e-480f-baf6-b99abb3c137e.Date
+
+relationship 1474649c-ae02-4774-8c31-2e2e64f3d4f2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: public_staff.hire_date
+	toColumn: LocalDateTable_efb10672-1e27-4299-9b6a-6fbbb850365f.Date
+
+relationship fa34173e-3991-401a-afcf-7a4bd1584e64
+	fromColumn: public_orders.client_id
+	toColumn: public_clients.client_id
+
+	annotation PBI_IsFromSource = FS
+
+relationship 4255eb71-c01e-4496-86ba-d14587942358
+	fromColumn: public_orders.order_status_id
+	toColumn: public_order_status.status_id
+
+	annotation PBI_IsFromSource = FS
+
+relationship 5b3a7e83-b572-4f88-8746-3de98637d885
+	fromColumn: public_sales.item_id
+	toColumn: nomenclature_reference.item_id
+
+	annotation PBI_IsFromSource = FS
+
+relationship 0c5e4632-72b5-4c30-b45e-d80153c4c2cf
+	fromColumn: public_sales.order_id
+	toColumn: public_orders.order_id
+
+	annotation PBI_IsFromSource = FS
+
+relationship 5ccb30c9-72df-4adf-974a-6b0a67e0d343
+	fromColumn: public_stocks.item_id
+	toColumn: nomenclature_reference.item_id
+
+	annotation PBI_IsFromSource = FS
+
+relationship 10373b47-0744-4a2d-9112-43f134ebd2a9
+	fromColumn: public_stocks.warehouse_id
+	toColumn: public_wb.warehouse_id
+
+	annotation PBI_IsFromSource = FS
+
+relationship 32709eff-cda7-41ce-9d04-d29b29ce5bad
+	fromColumn: public_revenue_wb.warehouse_id
+	toColumn: public_wb.warehouse_id
+
+	annotation PBI_IsFromSource = FS
+
+relationship cc15defb-5fda-468b-b9ea-10e560492c67
+	fromColumn: public_staff.warehouse_id
+	toColumn: public_wb.warehouse_id
+
+	annotation PBI_IsFromSource = FS
+
+relationship 618ad6c8-c33b-d897-34d7-2356edce52cf
+	fromColumn: public_sales.item_id
+	toColumn: public_items.item_id
+
+relationship 64fd1ac6-8058-f9dd-3286-46e7ec8f9220
+	fromColumn: sales_summary.client_id
+	toColumn: public_clients.client_id
+
+relationship 81568468-0a04-85f3-fe94-cfbba670dbf3
+	fromColumn: sales_view.order_id
+	toColumn: public_orders.order_id
+
+relationship b6bb7536-d971-7f61-2847-664581b6d1f5
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: public_incomes.region
+	toColumn: public_wb.location_region
+
+relationship 9640fd0d-ebe7-4af0-8a67-d955eb2eea58
+	joinOnDateBehavior: datePartOnly
+	fromColumn: public_sales.sale_date
+	toColumn: LocalDateTable_eb985169-2d52-4efb-b6d3-f800834056cd.Date
+
+relationship bd60956b-c583-4e5b-9894-169709d6eb1f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: public_incomes.date
+	toColumn: LocalDateTable_89778c7d-f7ea-4a41-be20-b6b3e5011222.Date
+
+relationship 731714bd-3cd7-5a10-93d7-870bc962ee91
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: tariffs_and_shipping.region
+	toColumn: public_wb.location_region
+
+relationship 6cba1e4c-95d2-485a-8451-a57840e7254e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Date.Date
+	toColumn: LocalDateTable_a3652459-d733-4bf2-8a7b-8e4bfe604cf2.Date
+
+relationship b45d9188-40ba-49e1-c835-3a22bf200cdd
+	fromColumn: public_sales_reports.generation_date
+	toColumn: Date.Date
+
+relationship 5d3e6690-79bf-61da-89ba-7355dda998ee
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: public_view_name.date_created
+	toColumn: Date.Date
+
+relationship f938db14-80c9-def3-284c-a5fef5ab6070
+	fromColumn: public_orders.order_date
+	toColumn: Date.Date
+
+relationship b7309ff3-f98a-e0c3-a841-3d3cd4e14339
+	fromColumn: public_revenue_wb.date
+	toColumn: Date.Date
+
+relationship 127d45b1-023c-bbf6-5347-a1952d9633bc
+	isActive: false
+	fromColumn: sales_view.order_date
+	toColumn: Date.Date
+

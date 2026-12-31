@@ -1,0 +1,257 @@
+table 'Sample - Superstore_Orders'
+	lineageTag: 2af0a748-c28d-49ec-89a4-659f4d08472f
+
+	column Category
+		dataType: string
+		lineageTag: 26767d7a-6931-4b75-b6b8-0a7455fd6bf9
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		lineageTag: ae70a9e1-2eee-463f-8bda-858901576ce2
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country/Region
+		dataType: string
+		lineageTag: 9f06686e-4e36-4d94-95d7-8c293fb74e19
+		summarizeBy: none
+		sourceColumn: Country/Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer ID'
+		dataType: string
+		lineageTag: 7a1e73fa-0f98-4f99-b8ca-0f4fc01109f3
+		summarizeBy: none
+		sourceColumn: Customer ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Name'
+		dataType: string
+		lineageTag: eac168a4-e1c4-4e7b-acc8-86893ebccabe
+		summarizeBy: none
+		sourceColumn: Customer Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: c080c3b5-cc40-4467-90f4-8da90fec1af1
+		summarizeBy: none
+		sourceColumn: Order Date
+
+		variation Изменение
+			isDefault
+			relationship: 2a5ed00a-9903-4013-a047-3fc67384ef86
+			defaultHierarchy: LocalDateTable_992b0ba2-9964-45e9-8902-104dfcb77d60.'Иерархия дат'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Order ID'
+		dataType: string
+		lineageTag: a378d276-b81c-4249-aa11-cce4a5ee6408
+		summarizeBy: none
+		sourceColumn: Order ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Postal Code'
+		dataType: int64
+		formatString: 0
+		lineageTag: 020e88b6-e347-4248-b7e2-32d6b6f71342
+		summarizeBy: count
+		sourceColumn: Postal Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product ID'
+		dataType: string
+		lineageTag: 218e4a42-fed3-4edd-afa3-d104a657caaf
+		summarizeBy: none
+		sourceColumn: Product ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Name'
+		dataType: string
+		lineageTag: 0fc7d03e-8849-476c-ae75-a4c5cfd24e18
+		summarizeBy: none
+		sourceColumn: Product Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 5577da51-1ce5-4bff-ae58-e468721c81e8
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Row ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: 1048b22c-cf54-49cb-91e9-4ea97d093c8b
+		summarizeBy: count
+		sourceColumn: Row ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Segment
+		dataType: string
+		lineageTag: a249b670-b990-4e21-9ce1-0ad4c710aafd
+		summarizeBy: none
+		sourceColumn: Segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ship Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8866b8c3-01d1-4fca-aee9-d88660b1e815
+		summarizeBy: none
+		sourceColumn: Ship Date
+
+		variation Изменение
+			isDefault
+			relationship: 4104b6d8-77c4-4d2c-a0f4-a3d0e81862be
+			defaultHierarchy: LocalDateTable_acf4152c-19d1-418c-805a-b5e67aaea0ee.'Иерархия дат'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Ship Mode'
+		dataType: string
+		lineageTag: 324f19cc-2362-46e1-a784-336c059433c5
+		summarizeBy: none
+		sourceColumn: Ship Mode
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ship Status'
+		dataType: string
+		lineageTag: 5d4c5ed5-49f5-4b3e-81a8-0e3a7b111f35
+		summarizeBy: none
+		sourceColumn: Ship Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column State
+		dataType: string
+		lineageTag: 5edf6ee0-5d40-4bec-9b68-ad34ddbd8371
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sub-Category
+		dataType: string
+		lineageTag: 011e2d5e-5248-497f-a63f-aa941daa1889
+		summarizeBy: none
+		sourceColumn: Sub-Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Days to Ship Actual'
+		dataType: int64
+		formatString: 0
+		lineageTag: 407e5076-879b-4855-9bf2-ad7f07e509f5
+		summarizeBy: sum
+		sourceColumn: Days to Ship Actual
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Days to Ship Scheduled'
+		dataType: int64
+		formatString: 0
+		lineageTag: 724088a6-d1ee-4b92-bbd3-3daa4bfe96b1
+		summarizeBy: sum
+		sourceColumn: Days to Ship Scheduled
+
+		annotation SummarizationSetBy = Automatic
+
+	column Discount
+		dataType: double
+		lineageTag: d7508b9f-3c74-4752-97f4-c441c3757343
+		summarizeBy: sum
+		sourceColumn: Discount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Profit
+		dataType: int64
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 0d20e39a-fffa-495d-915f-be3a82132652
+		summarizeBy: sum
+		sourceColumn: Profit
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: a92c17b0-ae26-426e-923b-7be37c14af02
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: int64
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 45fd6626-24d0-4069-9e15-c5cd0949e10a
+		summarizeBy: sum
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Forecast'
+		dataType: int64
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: c079ec11-4856-44b0-adc2-152a98309207
+		summarizeBy: sum
+		sourceColumn: Sales Forecast
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Type' = IF(ISTEXT(LEFT([Product Name], 1)), LEFT([Product Name], FIND(" ", [Product Name], 1, LEN([Product Name]))), "Other")
+		dataType: string
+		lineageTag: f9414f0f-7078-4f04-8e4f-1734a6846eac
+		summarizeBy: none
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Sample - Superstore_Orders' = m
+		mode: import
+		source =
+				let
+				    Источник = Csv.Document(File.Contents("C:\Users\Sergey\OneDrive\Documents\GitHub\power-bi-dashboards\03_superstore_power_bi\data\superstore_orders.csv"),[Delimiter=";", Columns=25, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Повышенные заголовки" = Table.PromoteHeaders(Источник, [PromoteAllScalars=true]),
+				    #"Измененный тип" = Table.TransformColumnTypes(#"Повышенные заголовки",{{"Profit", type text}, {"Sales", type text}, {"Sales Forecast", type text}}),
+				    #"Замененное значение" = Table.ReplaceValue(#"Измененный тип","$","",Replacer.ReplaceText,{"Profit", "Sales", "Sales Forecast"}),
+				    #"Замененное значение1" = Table.ReplaceValue(#"Замененное значение","(","-",Replacer.ReplaceText,{"Profit", "Sales", "Sales Forecast"}),
+				    #"Замененное значение2" = Table.ReplaceValue(#"Замененное значение1",")","",Replacer.ReplaceText,{"Profit", "Sales", "Sales Forecast"}),
+				    #"Измененный тип1" = Table.TransformColumnTypes(#"Замененное значение2",{{"Days to Ship Scheduled", Int64.Type}, {"Days to Ship Actual", Int64.Type}, {"Discount", Percentage.Type}, {"Row ID", Int64.Type}, {"Postal Code", Int64.Type}, {"Order Date", type date}, {"Ship Date", type date}, {"Quantity", Int64.Type}, {"Profit", Int64.Type}, {"Sales", Int64.Type}, {"Sales Forecast", Int64.Type}}),
+				    #"Замененное значение3" = Table.ReplaceValue(#"Измененный тип1"," "," ",Replacer.ReplaceText,{"Product Name"})
+				in
+				    #"Замененное значение3"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Навигация
+

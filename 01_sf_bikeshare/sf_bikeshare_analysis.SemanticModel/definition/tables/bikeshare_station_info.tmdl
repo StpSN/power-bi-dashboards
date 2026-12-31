@@ -1,0 +1,123 @@
+table bikeshare_station_info
+	isHidden
+	lineageTag: 845dbd81-01dd-468c-90d2-439da43cd94e
+
+	column station_id
+		dataType: string
+		lineageTag: 15ca7347-bf38-4a1b-bacf-cc12c79b5a6a
+		summarizeBy: none
+		sourceColumn: station_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column name
+		dataType: string
+		lineageTag: b8f64947-3c73-4110-8b99-b367ae4c6e47
+		summarizeBy: none
+		sourceColumn: name
+
+		annotation SummarizationSetBy = Automatic
+
+	column short_name
+		dataType: string
+		lineageTag: ee3213b3-f09d-4eb8-8ab8-02ef5d9f8d9c
+		summarizeBy: none
+		sourceColumn: short_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column lat
+		dataType: double
+		lineageTag: 6db04332-7181-43fe-9b85-c574ee54359c
+		summarizeBy: none
+		sourceColumn: lat
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column lon
+		dataType: double
+		lineageTag: a2514f50-a84c-4b27-ae2f-7ed5170a1a3b
+		summarizeBy: none
+		sourceColumn: lon
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column region_id
+		dataType: int64
+		formatString: 0
+		lineageTag: ecc01833-59c8-4a4b-91d2-53b4cb2ee2c7
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column rental_methods
+		dataType: string
+		lineageTag: 482a4e10-2ba3-44f0-9636-366ebb250e29
+		summarizeBy: none
+		sourceColumn: rental_methods
+
+		annotation SummarizationSetBy = Automatic
+
+	column capacity
+		dataType: int64
+		formatString: 0
+		lineageTag: 1891a805-c55c-4ae5-8617-7cbc21be4ed0
+		summarizeBy: none
+		sourceColumn: capacity
+
+		annotation SummarizationSetBy = Automatic
+
+	column external_id
+		dataType: string
+		lineageTag: 1a5d4538-3f94-4aea-9eab-ad9f8abbbd22
+		summarizeBy: none
+		sourceColumn: external_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column eightd_has_key_dispenser
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 77bd8bdc-7126-4a2f-97b4-bee06268d89e
+		summarizeBy: none
+		sourceColumn: eightd_has_key_dispenser
+
+		annotation SummarizationSetBy = Automatic
+
+	column has_kiosk
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 34d256d0-bfce-44f7-8e3c-3b9198238fc9
+		summarizeBy: none
+		sourceColumn: has_kiosk
+
+		annotation SummarizationSetBy = Automatic
+
+	column station_geom
+		dataType: string
+		lineageTag: c35dcd21-4841-44c9-8c66-2422fa0cfc37
+		summarizeBy: none
+		sourceColumn: station_geom
+
+		annotation SummarizationSetBy = Automatic
+
+	partition bikeshare_station_info = m
+		mode: import
+		source =
+				let
+				    Источник = GoogleBigQuery.Database([Implementation="2.0"]),
+				    #"bigquery-public-data_Database" = Источник{[Name="bigquery-public-data",Kind="Database"]}[Data],
+				    san_francisco_bikeshare_Schema = #"bigquery-public-data_Database"{[Name="san_francisco_bikeshare",Kind="Schema"]}[Data],
+				    bikeshare_station_info_Table = san_francisco_bikeshare_Schema{[Name="bikeshare_station_info",Kind="Table"]}[Data]
+				in
+				    bikeshare_station_info_Table
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

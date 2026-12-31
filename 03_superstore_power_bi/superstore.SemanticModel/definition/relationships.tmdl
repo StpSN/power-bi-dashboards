@@ -1,0 +1,10 @@
+relationship 2a5ed00a-9903-4013-a047-3fc67384ef86
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Sample - Superstore_Orders'.'Order Date'
+	toColumn: LocalDateTable_992b0ba2-9964-45e9-8902-104dfcb77d60.Date
+
+relationship 4104b6d8-77c4-4d2c-a0f4-a3d0e81862be
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Sample - Superstore_Orders'.'Ship Date'
+	toColumn: LocalDateTable_acf4152c-19d1-418c-805a-b5e67aaea0ee.Date
+

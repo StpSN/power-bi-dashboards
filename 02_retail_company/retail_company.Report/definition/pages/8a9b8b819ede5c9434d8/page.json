@@ -1,0 +1,70 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "8a9b8b819ede5c9434d8",
+  "displayName": "Сотрудники и эффективность",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "bef3a20833c079098c31",
+      "target": "57247ab34300cd791b7b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "bef3a20833c079098c31",
+      "target": "2dffc464b0ee52e03081",
+      "type": "NoFilter"
+    },
+    {
+      "source": "bef3a20833c079098c31",
+      "target": "d16a2351b067c4d31ce0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7c25b611013e30d2089b",
+      "target": "d16a2351b067c4d31ce0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7c25b611013e30d2089b",
+      "target": "2dffc464b0ee52e03081",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7c25b611013e30d2089b",
+      "target": "57247ab34300cd791b7b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78dce922015155255768",
+      "target": "d16a2351b067c4d31ce0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78dce922015155255768",
+      "target": "2dffc464b0ee52e03081",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78dce922015155255768",
+      "target": "57247ab34300cd791b7b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78dce922015155255768",
+      "target": "6a92809cd3608965a372",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78dce922015155255768",
+      "target": "bef3a20833c079098c31",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78dce922015155255768",
+      "target": "7c25b611013e30d2089b",
+      "type": "NoFilter"
+    }
+  ]
+}

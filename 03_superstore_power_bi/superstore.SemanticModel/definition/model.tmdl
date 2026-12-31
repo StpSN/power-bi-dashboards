@@ -1,0 +1,22 @@
+model Model
+	culture: ru-RU
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: ru-RU
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Sample - Superstore_Orders"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'Sample - Superstore_Orders'
+ref table DateTableTemplate_cf800671-a14c-48b7-8e06-5b1f9b0544ff
+ref table LocalDateTable_992b0ba2-9964-45e9-8902-104dfcb77d60
+ref table LocalDateTable_acf4152c-19d1-418c-805a-b5e67aaea0ee
+ref table Меры
+
+ref cultureInfo ru-RU
+

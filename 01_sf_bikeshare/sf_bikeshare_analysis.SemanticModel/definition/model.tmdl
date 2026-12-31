@@ -1,0 +1,23 @@
+model Model
+	culture: ru-RU
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: ru-RU
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["bikeshare_regions","bikeshare_station_info","bikeshare_trips"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table bikeshare_regions
+ref table bikeshare_station_info
+ref table bikeshare_trips
+ref table Dates
+ref table Stations
+ref table Меры
+
+ref cultureInfo ru-RU
+

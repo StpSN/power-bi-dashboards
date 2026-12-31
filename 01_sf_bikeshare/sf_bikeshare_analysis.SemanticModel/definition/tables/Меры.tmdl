@@ -1,0 +1,180 @@
+/// Все меры отчёта
+table Меры
+	lineageTag: 538c4c9d-3da6-43b5-a15d-08f690d8eab9
+
+	measure Поездки = COUNTROWS(bikeshare_trips)
+		formatString: #,0
+		displayFolder: 1. Объём
+		lineageTag: fc111e1b-b8c3-4c44-be8c-0ef4707e74ba
+
+	/// Те же поездки, показанные в тысячах
+	measure 'Поездки, тыс.' = [Поездки]
+		formatString: #,0,
+		displayFolder: 1. Объём
+		lineageTag: f36f37c3-372a-4f34-982a-18064e329910
+
+	/// Делится на дни, в которые были поездки, поэтому перерыв 2016–2017 не занижает результат
+	measure 'Поездок в день' = DIVIDE([Поездки], DISTINCTCOUNT(bikeshare_trips[Дата поездки]))
+		formatString: #,0
+		displayFolder: 1. Объём
+		lineageTag: a853079a-3410-40bc-9b95-48d483a9f6e4
+
+	measure 'Доля поездок, %' = DIVIDE([Поездки], CALCULATE([Поездки], ALLSELECTED()))
+		formatString: 0.0%
+		displayFolder: 1. Объём
+		lineageTag: bf7531a5-a4a3-4be3-b96a-413366c055c5
+
+	/// Рост к предыдущему месяцу. Сравниваются только месяцы с полными данными; пусто, если сравнивать не с чем
+	measure 'Рост к пред. месяцу, %' =
+			VAR Shift = 1
+			VAR FullMonths = CALCULATETABLE(VALUES(Dates[Индекс месяца]), REMOVEFILTERS(), Dates[Полный месяц] = TRUE())
+			VAR CurrentMonths = FILTER(VALUES(Dates[Индекс месяца]), Dates[Индекс месяца] IN FullMonths && Dates[Индекс месяца] - Shift IN FullMonths)
+			VAR PriorMonths = SELECTCOLUMNS(CurrentMonths, "Idx", Dates[Индекс месяца] - Shift)
+			VAR CurrentTrips = CALCULATE([Поездки], CurrentMonths)
+			VAR PriorTrips =
+				CALCULATE(
+					[Поездки],
+					REMOVEFILTERS(Dates[Date], Dates[Год], Dates[Квартал], Dates[Месяц], Dates[Номер месяца], Dates[Год-квартал], Dates[Год-месяц], Dates[Начало месяца], Dates[Индекс месяца]),
+					TREATAS(PriorMonths, Dates[Индекс месяца])
+				)
+			RETURN
+				IF(NOT ISINSCOPE(Dates[Date]), DIVIDE(CurrentTrips - PriorTrips, PriorTrips))
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2. Рост
+		lineageTag: b05f8b19-3daa-43a8-be75-ca28dd05f80c
+
+	/// Рост к предыдущему кварталу. В неполном квартале сравниваются только парные месяцы: апрель 2018 с январём 2018
+	measure 'Рост к пред. кварталу, %' =
+			VAR Shift = 3
+			VAR FullMonths = CALCULATETABLE(VALUES(Dates[Индекс месяца]), REMOVEFILTERS(), Dates[Полный месяц] = TRUE())
+			VAR CurrentMonths = FILTER(VALUES(Dates[Индекс месяца]), Dates[Индекс месяца] IN FullMonths && Dates[Индекс месяца] - Shift IN FullMonths)
+			VAR PriorMonths = SELECTCOLUMNS(CurrentMonths, "Idx", Dates[Индекс месяца] - Shift)
+			VAR CurrentTrips = CALCULATE([Поездки], CurrentMonths)
+			VAR PriorTrips =
+				CALCULATE(
+					[Поездки],
+					REMOVEFILTERS(Dates[Date], Dates[Год], Dates[Квартал], Dates[Месяц], Dates[Номер месяца], Dates[Год-квартал], Dates[Год-месяц], Dates[Начало месяца], Dates[Индекс месяца]),
+					TREATAS(PriorMonths, Dates[Индекс месяца])
+				)
+			RETURN
+				IF(NOT ISINSCOPE(Dates[Date]), DIVIDE(CurrentTrips - PriorTrips, PriorTrips))
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2. Рост
+		lineageTag: 23a16aef-4eb9-4d72-8937-20ebf9ba903e
+
+	/// Рост к тому же периоду прошлого года, только по месяцам, полным в обоих годах: 2016 сравнивается с 2015 за январь–август
+	measure 'Рост к прошлому году, %' =
+			VAR Shift = 12
+			VAR FullMonths = CALCULATETABLE(VALUES(Dates[Индекс месяца]), REMOVEFILTERS(), Dates[Полный месяц] = TRUE())
+			VAR CurrentMonths = FILTER(VALUES(Dates[Индекс месяца]), Dates[Индекс месяца] IN FullMonths && Dates[Индекс месяца] - Shift IN FullMonths)
+			VAR PriorMonths = SELECTCOLUMNS(CurrentMonths, "Idx", Dates[Индекс месяца] - Shift)
+			VAR CurrentTrips = CALCULATE([Поездки], CurrentMonths)
+			VAR PriorTrips =
+				CALCULATE(
+					[Поездки],
+					REMOVEFILTERS(Dates[Date], Dates[Год], Dates[Квартал], Dates[Месяц], Dates[Номер месяца], Dates[Год-квартал], Dates[Год-месяц], Dates[Начало месяца], Dates[Индекс месяца]),
+					TREATAS(PriorMonths, Dates[Индекс месяца])
+				)
+			RETURN
+				IF(NOT ISINSCOPE(Dates[Date]) && HASONEVALUE(Dates[Год]), DIVIDE(CurrentTrips - PriorTrips, PriorTrips))
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2. Рост
+		lineageTag: a999ee57-797e-4e7d-a1d6-21a6e4730efe
+
+	/// Для матрицы по календарю: месяц сравнивается с прошлым месяцем, квартал — с прошлым кварталом, год — с прошлым годом
+	measure 'Рост к пред. периоду, %' =
+			SWITCH(
+				TRUE(),
+				ISINSCOPE(Dates[Месяц]), [Рост к пред. месяцу, %],
+				ISINSCOPE(Dates[Квартал]), [Рост к пред. кварталу, %],
+				ISINSCOPE(Dates[Год]), [Рост к прошлому году, %]
+			)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2. Рост
+		lineageTag: b59b5760-94fa-4f07-90a4-44fab7adb275
+
+	/// Без поездок дольше 24 часов: это невозвращённые велосипеды, они искажают среднее
+	measure 'Средняя длительность, мин' = CALCULATE(AVERAGE(bikeshare_trips[duration_sec]), KEEPFILTERS(bikeshare_trips[duration_sec] <= 86400)) / 60
+		formatString: 0.0
+		displayFolder: 3. Длительность
+		lineageTag: d5fa0062-8c97-41a0-8d55-c2a00e0269a5
+
+	measure 'Медианная длительность, мин' = MEDIAN(bikeshare_trips[duration_sec]) / 60
+		formatString: 0.0
+		displayFolder: 3. Длительность
+		lineageTag: 87ff90d6-0588-4372-9d33-59c382fc24e4
+
+	measure Отправления = [Поездки]
+		formatString: #,0
+		displayFolder: 4. Станции
+		lineageTag: 1bf00b5b-cbf4-47db-ab96-b4fde4dfda4f
+
+	measure Прибытия = CALCULATE([Поездки], USERELATIONSHIP(bikeshare_trips[Ключ станции финиша], Stations[Ключ станции]))
+		formatString: #,0
+		displayFolder: 4. Станции
+		lineageTag: b04e1702-ccb3-467c-adf8-7b5e79663123
+
+	/// Отправления и прибытия на одно место станции в день, за дни работы станции. Чем меньше, тем хуже станция используется. Только станции с известной вместимостью
+	measure 'Загрузка места в день' =
+			VAR StationsWithCapacity = FILTER(Stations, Stations[Вместимость] > 0)
+			VAR DataDays = CALCULATETABLE(DISTINCT(bikeshare_trips[Дата поездки]), REMOVEFILTERS(Stations))
+			VAR Operations = SUMX(StationsWithCapacity, [Отправления] + [Прибытия])
+			VAR SlotDays =
+				SUMX(
+					StationsWithCapacity,
+					VAR FirstDay = Stations[Первая поездка]
+					VAR LastDay = Stations[Последняя поездка]
+					RETURN
+						Stations[Вместимость] * COUNTROWS(FILTER(DataDays, [Дата поездки] >= FirstDay && [Дата поездки] <= LastDay))
+				)
+			RETURN
+				DIVIDE(Operations, SlotDays)
+		formatString: 0.00
+		displayFolder: 4. Станции
+		lineageTag: 50e2a27f-7cc6-4a7f-b233-1a7b734bed29
+
+	/// Загрузка относительно среднего по выбранным станциям: 1 — средняя, 0,25 — вчетверо ниже
+	measure 'Индекс загрузки' = DIVIDE([Загрузка места в день], CALCULATE([Загрузка места в день], ALLSELECTED(Stations)))
+		formatString: 0.00
+		displayFolder: 4. Станции
+		lineageTag: 77cc3b94-a9cb-43ac-a067-26b92d830654
+
+	/// Служебная: чем больше, тем хуже используется станция. Нужна для отбора наименее загруженных
+	measure 'Порядок недоиспользования' = DIVIDE(1, [Загрузка места в день])
+		formatString: 0.00
+		isHidden
+		displayFolder: 4. Станции
+		lineageTag: b5dcd922-890d-441c-860f-6ee695175af8
+
+	measure 'Поездки подписчиков' = CALCULATE([Поездки], KEEPFILTERS(bikeshare_trips[Тип пользователя] = "Подписчик"))
+		formatString: #,0
+		displayFolder: 5. Пользователи
+		lineageTag: 1ef47b7f-186e-46bf-97bb-b8144908c5e5
+
+	measure 'Поездки разовых пользователей' = CALCULATE([Поездки], KEEPFILTERS(bikeshare_trips[Тип пользователя] = "Разовый пользователь"))
+		formatString: #,0
+		displayFolder: 5. Пользователи
+		lineageTag: 2e521eeb-11f4-4cc6-95f1-5aa53188d189
+
+	measure 'Доля подписчиков, %' = DIVIDE([Поездки подписчиков], [Поездки])
+		formatString: 0.0%
+		displayFolder: 5. Пользователи
+		lineageTag: 72c42cd1-852a-4e87-8677-db7a501b4018
+
+	measure 'Средний возраст' = AVERAGE(bikeshare_trips[Возраст])
+		formatString: 0.0
+		displayFolder: 5. Пользователи
+		lineageTag: fcdb2e2b-45e6-4cc2-8934-2bce10ee2cc1
+
+	column Value
+		dataType: string
+		isHidden
+		lineageTag: d62b78b2-8039-4cdc-846b-9b02f7638b84
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Value]
+
+	partition Меры = calculated
+		mode: import
+		source = { "" }
+

@@ -1,0 +1,164 @@
+/// Календарь по дате начала поездки
+table Dates
+	lineageTag: cbb1b654-3d52-4216-9b5e-6dc63363c159
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd.MM.yyyy
+		lineageTag: 5d894755-7321-4ada-aea9-525994de67e0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = User
+
+	column Год
+		dataType: int64
+		formatString: 0
+		lineageTag: 74ec9bbe-0d5b-4fd3-b9cd-c0069a0c997a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Год]
+
+	column Квартал
+		dataType: string
+		lineageTag: f8abb046-ba30-453e-8488-0b0561003aa1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Квартал]
+
+	column 'Номер месяца'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c0d0286e-f45c-4dd2-91ad-6b782b7edb84
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Номер месяца]
+
+	column Месяц
+		dataType: string
+		lineageTag: 164de6b2-253e-4810-81a0-5414ec262a40
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Месяц]
+		sortByColumn: 'Номер месяца'
+
+	column Год-квартал
+		dataType: string
+		lineageTag: f1a0c892-f891-4868-b0eb-afa99c70ee16
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Год-квартал]
+
+	column Год-месяц
+		dataType: string
+		lineageTag: ae79a864-8b60-4fca-a899-1c2a3c9cd171
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Год-месяц]
+
+	/// Первое число месяца: непрерывная ось, на которой виден перерыв в данных
+	column 'Начало месяца'
+		dataType: dateTime
+		formatString: MMM yyyy
+		lineageTag: d15e9adb-434c-4a3c-b89c-fd543a04fb7b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Начало месяца]
+
+	column 'Индекс месяца'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6d742118-7f88-4d1e-855c-791423248199
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Индекс месяца]
+
+	column 'Номер дня недели'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f93dd05b-f21c-447c-b8ce-323900f0ad4a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Номер дня недели]
+
+	column 'День недели'
+		dataType: string
+		lineageTag: 397cd951-db89-48fa-b87b-eb53ce75f6cf
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [День недели]
+		sortByColumn: 'Номер дня недели'
+
+	column 'Тип дня'
+		dataType: string
+		lineageTag: fe59a1c5-5d06-4f87-9d00-f295b1469f90
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Тип дня]
+
+	/// Поездки есть в каждый день месяца. Рост считается только по таким месяцам
+	column 'Полный месяц'
+		dataType: boolean
+		isHidden
+		lineageTag: 0c0ce6d5-622b-4ed2-bbab-542756605422
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Полный месяц]
+
+	hierarchy Календарь
+		lineageTag: a840dc81-c048-4ef7-a34b-c1f891101cc5
+
+		level Год
+			lineageTag: 1bae44d7-4d02-416f-aa46-f94c435a3130
+			column: Год
+
+		level Квартал
+			lineageTag: c9fdd79a-25e7-4b42-ad29-1870e2369957
+			column: Квартал
+
+		level Месяц
+			lineageTag: 3597e2ab-2d57-47e1-9716-65a204b99d77
+			column: Месяц
+
+		level Дата
+			lineageTag: ad2acfc2-a10f-4a10-bd32-9ca3ee6ab087
+			column: Date
+
+	partition Dates = calculated
+		mode: import
+		source =
+				VAR TripDays = DISTINCT(bikeshare_trips[Дата поездки])
+				VAR Days =
+					CALENDAR(
+						DATE(YEAR(MINX(TripDays, [Дата поездки])), 1, 1),
+						DATE(YEAR(MAXX(TripDays, [Дата поездки])), 12, 31)
+					)
+				RETURN
+					ADDCOLUMNS(
+						Days,
+						"Год", YEAR([Date]),
+						"Квартал", "Q" & QUARTER([Date]),
+						"Номер месяца", MONTH([Date]),
+						"Месяц", FORMAT([Date], "MMMM", "ru-RU"),
+						"Год-квартал", YEAR([Date]) & " Q" & QUARTER([Date]),
+						"Год-месяц", FORMAT([Date], "yyyy-MM"),
+						"Начало месяца", DATE(YEAR([Date]), MONTH([Date]), 1),
+						"Индекс месяца", YEAR([Date]) * 12 + MONTH([Date]),
+						"Номер дня недели", WEEKDAY([Date], 2),
+						"День недели", FORMAT([Date], "dddd", "ru-RU"),
+						"Тип дня", IF(WEEKDAY([Date], 2) > 5, "Выходной", "Будний"),
+						"Полный месяц",
+							VAR MonthStart = DATE(YEAR([Date]), MONTH([Date]), 1)
+							VAR MonthEnd = EOMONTH([Date], 0)
+							RETURN
+								COUNTROWS(FILTER(TripDays, [Дата поездки] >= MonthStart && [Дата поездки] <= MonthEnd)) = DAY(MonthEnd)
+					)
+
+	annotation PBI_Id = a29775660b8e44e09986bc99bd566cb0
+

@@ -1,0 +1,71 @@
+table nomenclature_reference
+	lineageTag: 1c0766bb-c599-46a7-bd77-9520e589ccb3
+
+	column item_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 5df9c2f5-1708-4beb-8072-2a2b0132b0a9
+		summarizeBy: none
+		sourceColumn: item_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column sku
+		dataType: string
+		lineageTag: 9238889c-8676-41a9-9977-fe6ad61c2748
+		summarizeBy: none
+		sourceColumn: sku
+
+		annotation SummarizationSetBy = Automatic
+
+	column item_name
+		dataType: string
+		lineageTag: 0902b865-d4ab-4f3d-896f-3d6d296b0192
+		summarizeBy: none
+		sourceColumn: item_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: 359a4d76-a290-4bd8-94f9-232dcfa753fb
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column brand
+		dataType: string
+		lineageTag: 8ebd87ac-40e3-44a7-94ef-59c96b252c8d
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_at
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 950c6311-2b4c-483f-ad10-d4e3338b16d0
+		summarizeBy: none
+		sourceColumn: created_at
+
+		variation Изменение
+			isDefault
+			relationship: f70e5735-bc57-4969-93db-fc984132df66
+			defaultHierarchy: LocalDateTable_f7119680-60d2-46e9-af59-af8ea723b174.'Иерархия дат'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition nomenclature_reference = m
+		mode: import
+		source =
+				let
+				    Источник = MySQL.Database("49.13.21.61:3306", "Student", [ReturnSingleDatabase=true]),
+				    Student_nomenclature_reference = Источник{[Schema="Student",Item="nomenclature_reference"]}[Data]
+				in
+				    Student_nomenclature_reference
+
+	annotation PBI_ResultType = Table
+
